@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>投稿规划</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Applied before first paint so a saved theme does not flash.
+    try { var t = localStorage.getItem('planner.theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) { /* ignore */ }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="btnSidebar" type="button" aria-label="展开或收起论文栏" data-tip="论文栏">☰</button>
+    <div class="brand">投稿规划</div>
+    <button class="data-state" id="sourceInfo" type="button">正在读取数据…</button>
+    <div class="spacer"></div>
+    <button class="btn btn-quiet" id="btnChanges" type="button" hidden>日期变化</button>
+    <button class="btn btn-quiet" id="btnUpdate" type="button">更新数据</button>
+    <button class="btn btn-quiet" id="btnTheme" type="button">主题：自动</button>
+    <button class="btn btn-quiet" id="btnSettings" type="button" aria-haspopup="dialog">设置</button>
+  </header>
+
+  <main class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="论文">
+      <div class="side-head"><span>论文</span>
+        <button class="icon-btn" id="btnNewPaper" type="button" aria-label="新建论文" data-tip="新建论文">＋</button></div>
+      <ul class="paper-list" id="paperList"></ul>
+      <div class="side-head"><span>即将截止</span></div>
+      <div class="upcoming" id="upcoming"></div>
+    </nav>
+
+    <section class="workspace" id="workspace">
+      <div class="paper-head">
+        <div class="paper-title">
+          <h1 id="paperName">…</h1>
+          <details class="pop" id="paperMenu"><summary class="icon-btn" aria-label="论文操作">⋯</summary>
+            <div class="pop-body menu">
+              <button type="button" id="btnRenamePaper">重命名论文</button>
+              <button type="button" id="btnDeletePaper" class="danger">删除论文</button>
+            </div></details>
+        </div>
+        <dl class="stats" id="stats"></dl>
+      </div>
+
+      <section class="panel timeline-panel" id="timelinePanel" aria-label="时间轴">
+        <div class="toolbar">
+          <div class="plan-tabs" id="planTabs" role="tablist" aria-label="方案"></div>
+          <button class="icon-btn" id="btnNewPlan" type="button" aria-label="新建方案" data-tip="新建方案">＋</button>
+          <button class="btn btn-quiet btn-sm" id="btnUndo" type="button" data-tip="撤销当前方案的最近一次修改">撤销</button>
+          <details class="pop" id="planMenu"><summary class="icon-btn" aria-label="方案操作">⋯</summary>
+            <div class="pop-body menu">
+              <button type="button" id="btnCopyPlan">复制为新方案</button>
+              <button type="button" id="btnRenamePlan">重命名方案</button>
+              <button type="button" id="btnExportIcs">导出到日历（.ics）</button>
+              <button type="button" id="btnDeletePlan" class="danger">删除方案</button>
+            </div></details>
+          <div class="spacer"></div>
+          <div class="seg" id="modeSeg" role="group" aria-label="转投以哪个截止为准（当前方案）">
+            <button type="button" data-mode="abstract" data-tip="上一站通知须早于下一站的摘要截止">按摘要截止</button>
+            <button type="button" data-mode="full" data-tip="上一站通知须早于下一站的全文截止。&#10;假设已满足提前注册摘要等前置要求，不代表具体会议允许提前注册。">按全文截止</button>
+          </div>
+          <label class="switch"><input type="checkbox" id="smartFilter"><span>隐藏冲突候选</span></label>
+          <div class="seg" role="group" aria-label="时间轴缩放">
+            <button id="btnZoomOut" type="button" aria-label="缩小">−</button>
+            <button id="btnZoomIn" type="button" aria-label="放大">＋</button>
+            <button id="btnZoomPlan" type="button" data-tip="缩放到当前方案的起止时间">适配方案</button>
+            <button id="btnZoomReset" type="button" data-tip="今天前 1 个月至 DDL 后 2 个月">全程</button>
+          </div>
+        </div>
+        <div class="timeline" id="timeline">
+          <div class="tl-markers" id="tlMarkers" aria-hidden="true"></div>
+          <div class="tl-axis" id="tlAxis"></div>
+          <div class="tl-plans" id="tlPlans"></div>
+          <div class="tl-cand-head"><div class="tl-label"><b>候选</b></div><span id="candInfo"></span>
+            <button class="link-btn" id="btnClearVis" type="button" hidden>清除手动显隐</button></div>
+          <div class="tl-cands" id="tlCands"></div>
+          <div class="tl-cross" id="tlCross" aria-hidden="true" hidden><span></span></div>
+          <div class="tl-preview" id="tlPreview" aria-hidden="true" hidden><span></span></div>
+        </div>
+        <div class="tl-foot">
+          <span class="lg"><i class="sw rk-A"></i>CCF A</span><span class="lg"><i class="sw rk-B"></i>B</span><span class="lg"><i class="sw rk-C"></i>C</span><span class="lg"><i class="sw rk-N"></i>未列入</span>
+          <span class="lg"><i class="sw2"><b></b><b></b></i>浅：摘要→全文　深：全文→通知</span>
+          <span class="lg"><i class="sw hatch rk-N"></i>估算日期</span>
+          <span class="lg"><i class="sw fade rk-N"></i>通知未知</span>
+          <span class="spacer"></span>
+          <span class="tl-hint">把候选条块向上拖进方案即可加入 · 左右拖动平移 · Ctrl/⌘＋滚轮缩放</span>
+        </div>
+      </section>
+
+      <div class="splitter" id="splitter" role="separator" aria-orientation="horizontal" aria-label="调整时间轴高度" tabindex="0"></div>
+
+      <section class="panel explorer" id="explorer" aria-label="会议库">
+        <div class="toolbar" id="filters">
+          <input type="search" id="fSearch" placeholder="搜索会议（按 / 聚焦）" aria-label="搜索会议简称或全称">
+          <div class="seg" id="fScope" role="group" aria-label="范围"></div>
+          <div class="chips" id="fRank" role="group" aria-label="CCF 等级"></div>
+          <details class="pop" id="popField"><summary class="btn btn-quiet btn-sm">领域<span id="fieldCount"></span></summary>
+            <div class="pop-body"><div class="chips chips-col" id="fField"></div></div></details>
+          <details class="pop" id="popMore"><summary class="btn btn-quiet btn-sm">更多筛选<span id="moreCount"></span></summary>
+            <div class="pop-body more">
+              <div class="field"><span>日期状态</span><div class="chips" id="fStatus"></div></div>
+              <div class="field"><span>审稿方式</span><div class="chips" id="fReview"></div></div>
+              <div class="field"><span>截止日期范围（北京时间）</span>
+                <div class="inline">
+                  <select id="fDateKind" aria-label="按哪个截止日期"><option value="full">全文截止</option><option value="abstract">摘要截止</option></select>
+                  <input type="date" id="fDateFrom" aria-label="起始日期"> <span class="muted">至</span> <input type="date" id="fDateTo" aria-label="结束日期">
+                </div></div>
+              <label class="field"><span>通知早于本论文 DDL</span>
+                <select id="fNotif"><option value="">不限</option><option value="yes">是</option><option value="no">否</option><option value="unknown">未知</option></select></label>
+              <div class="field"><span>历史录用率（%）</span>
+                <div class="inline"><input type="number" id="fRateMin" min="0" max="100" placeholder="最低" aria-label="最低录用率"> <span class="muted">–</span>
+                  <input type="number" id="fRateMax" min="0" max="100" placeholder="最高" aria-label="最高录用率">
+                  <label class="check"><input type="checkbox" id="fRateUnknown"> 含未知</label></div></div>
+              <label class="check"><input type="checkbox" id="fPast"> 显示已截稿的历史届次</label>
+            </div></details>
+          <button class="link-btn" id="btnReset" type="button" hidden>清除筛选</button>
+          <div class="spacer"></div>
+          <div class="seg" id="viewSeg" role="group" aria-label="视图">
+            <button type="button" data-view="table">表格</button><button type="button" data-view="map">分布图</button>
+          </div>
+        </div>
+        <div class="sub-bar"><span id="resultCount"></span>
+          <button class="link-btn" id="btnCheckAll" type="button">全部加为候选</button>
+          <button class="link-btn" id="btnUncheckAll" type="button">全部移出候选</button></div>
+        <div class="table-wrap" id="tableWrap">
+          <table class="grid" id="grid">
+            <thead><tr>
+              <th scope="col" class="c-cand">候选</th>
+              <th data-sort="title" scope="col">会议</th>
+              <th data-sort="ccf" scope="col">CCF</th>
+              <th scope="col">领域</th>
+              <th data-sort="abstract" scope="col">摘要截止</th>
+              <th data-sort="full" scope="col">全文截止</th>
+              <th data-sort="notification" scope="col">结果通知</th>
+              <th data-sort="rate" scope="col">录用率</th>
+              <th scope="col">审稿</th>
+              <th data-sort="fit" scope="col">与当前方案</th>
+              <th scope="col"><span class="sr">操作</span></th>
+            </tr></thead>
+            <tbody id="gridBody"></tbody>
+          </table>
+          <div class="empty" id="emptyState" hidden></div>
+        </div>
+        <div class="map-wrap" id="mapWrap" hidden></div>
+      </section>
+    </section>
+
+    <aside class="drawer" id="drawer" aria-label="会议详情" hidden>
+      <div class="drawer-head"><div id="drawerTitle"></div>
+        <button class="icon-btn" id="btnCloseDrawer" type="button" aria-label="关闭详情">✕</button></div>
+      <div class="drawer-body" id="drawerBody"></div>
+    </aside>
+  </main>
+
+  <dialog id="settingsDialog">
+    <form method="dialog" class="dlg" id="settingsForm">
+      <h2>设置</h2>
+      <label class="field"><span>新论文的默认录用 DDL（北京时间当天结束）</span><input type="date" id="sDdl" required></label>
+      <label class="field"><span>自动更新间隔（小时）</span><input type="number" id="sInterval" min="1" max="720" step="1" required></label>
+      <p class="note">应用运行期间按此间隔检查数据源；关闭应用后不会在后台运行。</p>
+      <div class="dlg-actions"><button class="btn btn-quiet" value="cancel" type="submit" formnovalidate>取消</button>
+        <button class="btn" value="save" type="submit">保存</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="changesDialog">
+    <form method="dialog" class="dlg dlg-wide">
+      <h2>最近一次更新的日期变化</h2>
+      <p class="note" id="changesMeta"></p>
+      <div class="changes-body" id="changesBody"></div>
+      <div class="dlg-actions"><button class="btn" value="close" type="submit">关闭</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="askDialog">
+    <form method="dialog" class="dlg" id="askForm">
+      <h2 id="askTitle"></h2>
+      <p class="ask-text" id="askText"></p>
+      <input type="text" id="askInput" maxlength="80" aria-labelledby="askTitle">
+      <div class="dlg-actions"><button class="btn btn-quiet" value="cancel" type="submit" formnovalidate>取消</button>
+        <button class="btn" id="askOk" value="ok" type="submit">确定</button></div>
+    </form>
+  </dialog>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="core.js"></script>
+  <script src="explorer.js"></script>
+  <script src="drawer.js"></script>
+  <script src="planner.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

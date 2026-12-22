@@ -1,0 +1,5188 @@
+{
+ "checked": "2026-12-22",
+ "conferences": {
+  "AI/aaai": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "所有符合资格的作者都须承担少量审稿，除非有特殊情况。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All qualified authors are required to be available to review (light load), unless extenuating circumstances apply.",
+     "url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
+     "year": 2027
+    },
+    {
+     "quote": "AAAI-27 reviews are double blind (i.e., neither reviewers nor authors should be able to identify each other).",
+     "url": "https://aaai.org/conference/aaai/aaai-27/review-process/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/aamas": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿至少指定一位合格作者担任审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission must designate at least one qualified author who agrees to serve as a reviewer for AAMAS.",
+     "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/reciprocal-reviewer-policy/",
+     "year": 2027
+    },
+    {
+     "quote": "Reviewing is double-blind.",
+     "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/reviewer-guidelines/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/accv": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "所有作者应愿意在被要求时审稿，可能被自动加入审稿人库。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All authors are expected to be willing to serve as reviewers if requested.",
+     "url": "https://accv2026.org/submissions/author-guidelines/",
+     "year": 2026
+    },
+    {
+     "quote": "Double-Blind Review Policy",
+     "url": "https://accv2026.org/submissions/author-guidelines/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/acl": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "投稿走 ACL Rolling Review；须带一位合格的审稿贡献者（通常是作者）才保证获得评审。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions will only be guaranteed review if they bring a qualified service contributor, who must vouch that the submission is ready for consideration for acceptance at a top-tier conference (thereby also playing the role of paper nominator).",
+     "url": "https://2027.aclweb.org/calls/main/",
+     "year": 2027
+    },
+    {
+     "quote": "The reviewing process will continue to be double-blind.",
+     "url": "https://2027.aclweb.org/calls/main/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/acml": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "每篇投稿至少一位作者担任审稿人或领域主席，否则直接拒稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submissions without at least one author serving as a reviewer or area chair will be desk rejected.",
+     "url": "https://www.acml-conf.org/2026/calls/papers/",
+     "year": 2026
+    },
+    {
+     "quote": "All conference track submissions must be anonymized for double-blinded review.",
+     "url": "https://www.acml-conf.org/2026/calls/papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/aistats": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须在表单中提名一位作者作为互评审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "For each submission, the authors must nominate, in the submission form, one of the authors as a reciprocal reviewer for AISTATS 2027.",
+     "url": "https://virtual.aistats.org/Conferences/2027/CallForPapers",
+     "year": 2027
+    },
+    {
+     "quote": "AISTATS uses double-blind review.",
+     "url": "https://virtual.aistats.org/Conferences/2027/SubmissionFAQ",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/alt": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submitted paper will be reviewed by members of the program committee and judged on clarity, significance, and originality.",
+     "url": "https://algorithmiclearningtheory.org/alt2027/submission-instructions/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/bmvc": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "作者投稿即承诺按比例审稿，并应愿意在被要求时审稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "By submitting a paper, authors acknowledge a commitment to review a proportional number of papers for the conference.",
+     "url": "https://bmvc2026.bmva.org/calls/call-for-papers/",
+     "year": 2026
+    },
+    {
+     "quote": "Anonymity: BMVC 2026 employs a double-blind review process.",
+     "url": "https://bmvc2026.bmva.org/calls/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/cec": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Manuscripts will be reviewed by the Technical Program Committee.",
+     "url": "https://ieeecec.org/2027/initial-paper-submission-instructions",
+     "year": 2027
+    },
+    {
+     "quote": "Double-Anonymous Reviewing",
+     "url": "https://ieeecec.org/2027/initial-paper-submission-instructions",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/cicai": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All papers will be double-blind reviewed by the Program Committee based on technical quality, relevance, originality, significance, and clarity.",
+     "url": "http://cicai.caai.cn/15967/list.html",
+     "year": 2026
+    },
+    {
+     "quote": "CICAI 2026 uses double-blind review for regular papers.",
+     "url": "http://cicai.caai.cn/15967/list.html",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/coling": {
+   "mode": "reciprocal",
+   "rebuttal": true,
+   "note": "投稿走 ACL Rolling Review；须带一位合格的审稿贡献者（通常是作者）才保证获得评审。",
+   "evidence": [
+    {
+     "quote": "Submissions will only be guaranteed review if they bring a qualified service contributor, who must vouch that the submission is ready for consideration for acceptance at a top-tier conference (thereby also playing the role of paper nominator).",
+     "url": "https://aclrollingreview.org/cfp"
+    }
+   ]
+  },
+  "AI/colm": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿需贡献一位审稿人；投稿 4 篇及以上的作者自动进入审稿人库。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "COLM has two reciprocal reviewing requirements: a 'per-submission' requirement, and a 'per-reviewer' requirement.",
+     "url": "https://colm.cc/Conferences/2026/CallForPapers",
+     "year": 2026
+    },
+    {
+     "quote": "Submissions will be double blind: reviewers and ACs cannot see author names when conducting reviews, and authors cannot see reviewer and AC names.",
+     "url": "https://colm.cc/Conferences/2026/CallForPapers",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/colt": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions should be suitable for double-blind reviewing; in particular, submissions should NOT include author names or other identifying information.",
+     "url": "https://learningtheory.org/colt2027/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/corl": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿至少一位作者同意审稿；投稿 3 篇及以上者必须审稿，否则可能直接拒稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All submissions must include at least one author who agrees to serve as a CoRL reviewer.",
+     "url": "https://www.corl.org/contributions/instruction-for-authors",
+     "year": 2026
+    },
+    {
+     "quote": "CoRL is double-blind, which means all papers must be anonymized.",
+     "url": "https://www.corl.org/contributions/instruction-for-authors",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/cpal": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "正式论文轨道每篇投稿须有一位作者审稿，最多审 3 篇。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Every Proceedings Track submission must have at least one author who serves as a reviewer for up to 3 CPAL 2027 Proceedings Track papers.",
+     "url": "https://cpal.cc/call_for_papers/",
+     "year": 2027
+    },
+    {
+     "quote": "Proceedings Track: double-blind review.",
+     "url": "https://cpal.cc/call_for_papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/cvc": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each paper will be evaluated by a minimum of three regular program committee members or two senior program committee members.",
+     "url": "https://saiconference.com/CVC/CallforPapers",
+     "year": 2027
+    },
+    {
+     "quote": "Double-blind review - your PDF must be fully anonymised.",
+     "url": "https://saiconference.com/CVC/Submit",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/cvpr": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "所有作者自动进入审稿人库（获豁免者除外），由程序主席核对资格后分配论文。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All authors will be automatically added to the reviewer pool unless they are exempted; the PCs will then check reviewer qualifications before assigning papers.",
+     "url": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines",
+     "year": 2027
+    },
+    {
+     "quote": "This violates double-blind review.",
+     "url": "https://cvpr.thecvf.com/Conferences/2027/ReviewerTrainingMaterial",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/dai": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Review Double-Blind + AI-Assisted",
+     "url": "https://www.adai.ai/dai/2026/ai-paper-track.html",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/eacl": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿走 ACL Rolling Review，所有作者都应登记审稿，再按资格分配。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All authors are expected to sign up to review, or serve as an Area Chair or Senior Area Chair, with assignments subsequently based on qualifications.",
+     "url": "https://2027.eacl.org/calls/papers/",
+     "year": 2027
+    },
+    {
+     "quote": "The reviewing process will continue to be double-blind.",
+     "url": "https://2027.eacl.org/calls/papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/ecai": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿应提名一位合格作者参与互评（没有合格作者时可免）。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "For every submitted paper, the authors are expected to nominate one qualified reciprocal reviewer from among the paper’s authors, whenever such an author exists.",
+     "url": "https://ecai2027.org/calls/main-track.html",
+     "year": 2027
+    },
+    {
+     "quote": "Double-blind · two-phase review process",
+     "url": "https://ecai2027.org/calls/main-track.html",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/eccv": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "作者自动进入审稿人库（获豁免者除外），是否分配由主席决定。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Authors will be automatically added to the reviewer pool unless they are exempted.",
+     "url": "https://eccv.ecva.net/Conferences/2026/SubmissionPolicies",
+     "year": 2026
+    },
+    {
+     "quote": "Double blind review: ECCV reviewing is double blind, in that authors do not know the names of the area chairs or reviewers for their papers, and the area chairs/reviewers cannot, beyond a reasonable doubt, infer the names of the authors from the submission and the additional material.",
+     "url": "https://eccv.ecva.net/Conferences/2026/SubmissionPolicies",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/emnlp": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿走 ACL Rolling Review，所有作者都应登记审稿，再按资格分配。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All authors are expected to sign up to review, or serve as an Area Chair or Senior Area Chair, with assignments subsequently based on qualifications.",
+     "url": "https://2026.emnlp.org/calls/main_conference_papers/",
+     "year": 2026
+    },
+    {
+     "quote": "The reviewing process will continue to be double-blind.",
+     "url": "https://2026.emnlp.org/calls/main_conference_papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/esann": {
+   "mode": "invited",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The Technical Program Committee (TPC) of the conference is in charge of peer-reviewing submissions.",
+     "url": "https://www.esann.org/ethics",
+     "year": 2027
+    },
+    {
+     "quote": "The review process is single blind.",
+     "url": "https://www.esann.org/author_guidelines",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/eurogp": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "They will be peer reviewed by at least three members of the program committee.",
+     "url": "https://www.evostar.org/2027/eurogp/",
+     "year": 2027
+    },
+    {
+     "quote": "The reviewing process will be double-blind, please omit information about the authors in the submitted paper.",
+     "url": "https://www.evostar.org/2027/submit-paper/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/evoapps": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "They will be peer reviewed by at least three members of the program committee.",
+     "url": "https://www.evostar.org/2027/evoapps/",
+     "year": 2027
+    },
+    {
+     "quote": "The reviewing process will be double-blind, please omit information about the authors in the submitted paper.",
+     "url": "https://www.evostar.org/2027/submit-paper/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/evocop": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The submissions will be peer reviewed by members of the program committee.",
+     "url": "https://www.evostar.org/2027/submit-paper/",
+     "year": 2027
+    },
+    {
+     "quote": "The reviewing process will be double-blind, please omit information about the authors in the submitted paper.",
+     "url": "https://www.evostar.org/2027/evocop/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/evomusart": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The submissions will be peer reviewed by members of the program committee.",
+     "url": "https://www.evostar.org/2027/submit-paper/",
+     "year": 2027
+    },
+    {
+     "quote": "The reviewing process will be double-blind, please omit information about the authors in the submitted paper.",
+     "url": "https://www.evostar.org/2027/submit-paper/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/gecco": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Double-Blind Review Process",
+     "url": "https://gecco-2027.sigevo.org/Call+for+Papers",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/icann": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The review process of the ICANN 2026 is double-blind.",
+     "url": "https://e-nns.org/icann2026/submission/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/icaps": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "采用互评政策，作者可自荐，由程序主席筛选。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "To support a high-quality and sustainable peer-review process, ICAPS-27 will adopt a reciprocal reviewing policy.",
+     "url": "https://icaps27.icaps-conference.org/calls/cfp",
+     "year": 2027
+    },
+    {
+     "quote": "Submissions must be double-blind.",
+     "url": "https://icaps27.icaps-conference.org/calls/cfp",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/iccbr": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All submissions will be reviewed in a single-blind process using a common set of evaluation criteria.",
+     "url": "https://2026.iccbr.org/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/iccv": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每位作者都须担任审稿人。",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "Every author is required to serve as a reviewer (unless they hold another role in ICCV 2025).",
+     "url": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
+     "year": 2025
+    },
+    {
+     "quote": "Only if absolutely necessary and as long as the double-blind review process and deadline integrity are preserved.",
+     "url": "https://iccv.thecvf.com/Conferences/2025/AuthorGuidelines",
+     "year": 2025
+    }
+   ]
+  },
+  "AI/icdar": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "ICDAR 2027 will follow a double blind review process.",
+     "url": "https://icdar2027.org/paper-submission-instruction",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/iclr": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿 3 篇及以上的作者至少审 6 篇；其他投稿也有互评要求，见原文。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All authors who are on 3 or more papers must serve as a reviewer for at least 6 papers.",
+     "url": "https://iclr.cc/Conferences/2027/AuthorGuidelines",
+     "year": 2027
+    },
+    {
+     "quote": "Double-blind submission and anonymity",
+     "url": "https://iclr.cc/Conferences/2027/AuthorGuidelines",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/icml": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须指定一位作者作为互评审稿人，同一人最多代表 6 篇。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission must designate one of its authors as reciprocal reviewer, and an author can be designated as the reciprocal reviewer for at most 6 submissions.",
+     "url": "https://icml.cc/Conferences/2027/CallForPapers",
+     "year": 2027
+    },
+    {
+     "quote": "ICML reviewing process is double-blind.",
+     "url": "http://icml.cc/Conferences/2027/PeerReviewEthics",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/icmla": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Papers will be reviewed by the Program Committee on the basis of technical quality, originality, significance and clarity.",
+     "url": "https://www.icmla-conference.org/icmla27/callforpapers.html",
+     "year": 2027
+    },
+    {
+     "quote": "go through double-blind peer review process.",
+     "url": "https://www.icmla-conference.org/icmla27/howtosubmit.html",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/iconip": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "ICONIP employs a single-blind paper reviewing process.",
+     "url": "https://iconip2025.apnns.org/call-for-papers/",
+     "year": 2025
+    }
+   ]
+  },
+  "AI/icpr": {
+   "mode": "may_ask",
+   "blind": "double",
+   "note": "投稿作者受邀时必须参与审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Authors who submit papers to the conference are therefore required to contribute to the review process by serving as reviewers if invited.",
+     "url": "https://www.icpr2027.com/web/instructions_authors",
+     "year": 2027
+    },
+    {
+     "quote": "ICPRv 2027 uses a double-blind review process.",
+     "url": "https://www.icpr2027.com/web/instructions_authors",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/icra": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The author information will be visible to the editors and AEs only, but not to reviewers.",
+     "url": "https://2027.ieee-icra.org/?p=1964",
+     "year": 2027
+    },
+    {
+     "quote": "The ICRA review process is double-anonymous (both reviewers and authors stay anonymous).",
+     "url": "https://2027.ieee-icra.org/?p=1964",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/ictai": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Manuscripts will be reviewed by the Technical Program Committee.",
+     "url": "https://ictai.computer.org/2026/submissions/",
+     "year": 2026
+    },
+    {
+     "quote": "ICTAI 2026 uses a double-blind review process.",
+     "url": "https://ictai.computer.org/2026/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/ijcai": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "主轨道每篇投稿须指定一位合格作者互评，符合条件可豁免。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission must designate one qualified author as a reciprocal reviewer, unless an exemption applies.",
+     "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+     "year": 2027
+    },
+    {
+     "quote": "Anonymity: From the authors’ perspective, reviewing for IJCAI 2027 is double-blind.",
+     "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/ijcb": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿作者应同意在受邀时担任审稿人或领域主席。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitting authors are expected to agree to serve as reviewers or Area Chairs if invited by the Program Chairs.",
+     "url": "https://ijcb2027.ieee-biometrics.org/call-for-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "IJCB 2027 employs a double-blind peer review process.",
+     "url": "https://ijcb2027.ieee-biometrics.org/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/ijcnlp": {
+   "mode": "invited",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each paper will receive a minimum of three reviews.",
+     "url": "https://2026.aaclnet.org/calls/srw/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/ijcnn": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submissions will undergo double-blind peer review.",
+     "url": "https://ijcnn.org/2027/authors/call-for-position-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/intellisys": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each paper will undergo review by at least three regular program committee members or two senior program committee members.",
+     "url": "https://saiconference.com/IntelliSys/CallforPapers",
+     "year": 2027
+    },
+    {
+     "quote": "Double-blind review - your PDF must be fully anonymised.",
+     "url": "https://saiconference.com/IntelliSys/Submit",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/iros": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The IROS review process is double-anonymous (both reviewers and authors stay anonymous).",
+     "url": "https://2026.ieee-iros.org/contribute/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/kr": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submissions will be rigorously peer reviewed by PC members on the basis of the overall quality of their technical contribution, with special attention to the suitability of submissions in terms of the scope of the KR in the Wild Track.",
+     "url": "https://kr.org/KR2026/call_kr_in_the_wild.html",
+     "year": 2026
+    },
+    {
+     "quote": "Submissions should be anonymous and will be subject to double-blind peer review.",
+     "url": "https://kr.org/KR2026/submission.html",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/ksem": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2024,
+   "evidence": [
+    {
+     "quote": "Double-Blinded Review Process",
+     "url": "https://ksem24.ai-edge.net/submission.html",
+     "year": 2024
+    }
+   ]
+  },
+  "AI/log": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submissions will be double-blind: reviewers cannot see author names when conducting reviews, and authors cannot see reviewer names.",
+     "url": "https://logconference.org/cfp",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/naacl": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿走 ACL Rolling Review；须带一位合格的审稿贡献者（通常是作者）才保证获得评审。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions will only be guaranteed review if they bring a qualified service contributor, who must vouch that the submission is ready for consideration for acceptance at a top-tier conference (thereby also playing the role of paper nominator).",
+     "url": "https://aclrollingreview.org/cfp"
+    },
+    {
+     "quote": "Anonymity: Review is double-blind.",
+     "url": "https://2027.naacl.org/calls/srw/",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/nips": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "有合格作者的投稿必须提名一位作者审稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Double-blind Reviewing: For Reviewers",
+     "url": "https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines",
+     "year": 2026
+    },
+    {
+     "quote": "To further deepen our reviewer pool, every submission had to nominate an author to review if they had a qualified author.",
+     "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/nlpcc": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Every research paper submitted to NLPCC 2026 will undergo a \"double-blind\" reviewing process: the PC members and referees who review the paper will not know the identity of the authors.",
+     "url": "http://tcci.ccf.org.cn/conference/2026/calls/",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/ppsn": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Authors’ names need not be hidden for the reviewing process.",
+     "url": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2025-October/043631.html",
+     "year": 2026,
+     "via": "search"
+    }
+   ]
+  },
+  "AI/pricai": {
+   "mode": "may_ask",
+   "blind": "double",
+   "note": "投稿作者自动进入候选审稿人库，可能被要求审稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "By submitting to the conference, each author volunteers will be entered into the pool of potential PC members/reviewers for PRICAI 2026 and may be asked to review papers for the conference.",
+     "url": "https://2026.pricai.org/submission",
+     "year": 2026
+    },
+    {
+     "quote": "Double Anonymous Review Instructions",
+     "url": "https://2026.pricai.org/submission",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/probml": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The review process will be double-blind.",
+     "url": "https://probml.cc/call",
+     "year": 2026
+    }
+   ]
+  },
+  "AI/rss": {
+   "mode": "unknown",
+   "rebuttal": true,
+   "evidence": []
+  },
+  "AI/uai": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须提名一位作者担任审稿人或领域主席；投稿 3 篇及以上者必须参与。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission must nominate one of its authors to fulfill the reciprocal reviewing requirement by serving as either reviewer or (senior) area chair.",
+     "url": "https://www.auai.org/uai2027/submission_instructions",
+     "year": 2027
+    },
+    {
+     "quote": "The reviewing process is double blind.",
+     "url": "https://www.auai.org/uai2027/submission_instructions",
+     "year": 2027
+    }
+   ]
+  },
+  "AI/wacv": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "所有作者都有审稿义务。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All authors are obligated to serve as reviewers when submitting a paper, Papers may be matched to reviewers and ACs through automated or semi-automated means.",
+     "url": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides",
+     "year": 2027
+    },
+    {
+     "quote": "Only if absolutely necessary and as long as the double-blind review process and deadline integrity are preserved.",
+     "url": "https://wacv.thecvf.com/Conferences/2027/AuthorGuides",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/3dv": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿应提名一位作者审稿，每篇对应最多审 3 篇。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "As is common for other computer vision conferences, authors of 3DV submissions are expected to participate in the review process as reviewers.",
+     "url": "https://3dvconf.github.io/2027/author-guidelines",
+     "year": 2027
+    },
+    {
+     "quote": "The review process is double blind.",
+     "url": "https://3dvconf.github.io/2027/author-faq",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/casa": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be reviewed by the Program Committee.",
+     "url": "https://www.cgs-network.org/casaxr27/call-for-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "CASAXR2027 uses a double-blind review process.",
+     "url": "https://www.cgs-network.org/casaxr27/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/cccg": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All submissions will undergo peer review by the Program Committee.",
+     "url": "https://sites.google.com/view/cccg-2026/call-for-papers",
+     "year": 2026
+    },
+    {
+     "quote": "Double-Blind Review Process",
+     "url": "https://sites.google.com/view/cccg-2026/call-for-papers",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/cgi": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Find page limits, double-blind review guidance and the correct template for each track.",
+     "url": "https://cgs-network.org/cgi27/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/cog": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "CoG will use a double-blind review process.",
+     "url": "https://cog2025.inesc-id.pt/call-for-auxiliary-papers/",
+     "year": 2025
+    }
+   ]
+  },
+  "CG/eg": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "This information will be visible to IPC members but not to reviewers.",
+     "url": "https://eg2027.isti.cnr.it/call-for-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "All submissions will undergo a double-blind two-step review process.",
+     "url": "https://eg2027.isti.cnr.it/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/egsr": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 4 位",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "For each submitted research paper, a minimum of four reviews will be provided to the authors, who will then be able to provide a rebuttal to clarify misunderstandings and answer the reviewers’ questions.",
+     "url": "https://egsr2026.inria.fr/call-for-papers/",
+     "year": 2026
+    },
+    {
+     "quote": "The EGSR review process is fully double-blind: The reviewers do not know the identity of the authors, and the authors do not know the identity of the reviewers.",
+     "url": "https://egsr2026.inria.fr/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/eurovis": {
+   "mode": "invited",
+   "blind": "mixed",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All valid short paper submissions will be peer-reviewed by an international program committee.",
+     "url": "https://eurovis27.github.io/web/submissions/short-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "In contrast to previous years, double-blind reviewing is optional but not required.",
+     "url": "https://eurovis27.github.io/web/submissions/author-guidelines/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/eusipco": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The review process is single-blind.",
+     "url": "https://eusipco2027.de/conference-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/gmp": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All papers will be rigorously peer-reviewed by members of the international program committee of GMP.",
+     "url": "https://gmp2026.kma.zcu.cz/index.php?clanek=papersubmission",
+     "year": 2026
+    },
+    {
+     "quote": "The review process will be double-blind.",
+     "url": "https://gmp2026.kma.zcu.cz/index.php?clanek=papersubmission",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/icassp": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Following this, the paper is assigned to at least three reviewers from the relevant research areas for peer review.",
+     "url": "https://2027.ieeeicassp.org/about/editorial-policies/",
+     "year": 2027
+    },
+    {
+     "quote": "Papers undergo single-anonymous review (i.e., reviewers know the names of the authors, but reviewers are anonymous to the authors and other reviewers).",
+     "url": "https://2027.ieeeicassp.org/about/editorial-policies/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/icip": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Rigorous review process using double-anonymous review and an author rebuttal period",
+     "url": "https://2027.ieeeicip.org/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/icme": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿信息中含“指定作者审稿人”一项，是否必填取决于该届审稿参与政策。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Designated author-reviewer information, if required by the ICME 2027 reviewer participation policy.",
+     "url": "https://2027.ieeeicme.org/authors/initial-author-instructions",
+     "year": 2027
+    },
+    {
+     "quote": "Ensure that the document complies with all formatting and double-blind review requirements.",
+     "url": "https://2027.ieeeicme.org/authors/initial-author-instructions",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/icmr": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "每篇投稿须提名一位合格作者，受程序主席邀请后审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At least one qualified author of each submission is expected to serve as a reviewer for ACM ICMR 2027 when invited by the Technical Program Chairs.",
+     "url": "https://www.icmr2027.org/cfc",
+     "year": 2027
+    },
+    {
+     "quote": "ACM ICMR follows a double-blind review process for regular paper selection.",
+     "url": "https://www.icmr2027.org/cfc",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/icvrv": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "All valid submissions will receive at least three reviews by experts in the field and to will undergo a two-step review process ensure quality of accepted submissions.",
+     "url": "https://icvrv2025.aconf.org/callforpaper.html",
+     "year": 2025
+    },
+    {
+     "quote": "Reviewing is double-blind, so submissions (including any videos, etc.) MUST be suitably anonymized.",
+     "url": "https://icvrv2025.aconf.org/callforpaper.html",
+     "year": 2025
+    }
+   ]
+  },
+  "CG/interspeech": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "每篇投稿至少一位合作者必须审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At least one co-author of each submission must serve as a reviewer for Interspeech 2027, if any co-author meets ISCA's reviewer criteria (see https://isca-speech.org/Reviewing).",
+     "url": "https://interspeech2027.org/for_authors/submission-policy/",
+     "year": 2027
+    },
+    {
+     "quote": "Double-blind Review and Pre-prints Policy",
+     "url": "https://interspeech2027.org/for_authors/submission-policy/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/ismar": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿时须有一位资深作者登记审稿，至少 3 篇。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "A senior author or principal investigator is required to register to review at least three (3) papers through PCS at the time of submission.",
+     "url": "https://www.ieeeismar.net/2026/guidelines/author-guidelines",
+     "year": 2026
+    },
+    {
+     "quote": "Double-Blind Process and Anonymity Policy",
+     "url": "https://www.ieeeismar.net/2026/guidelines/author-guidelines",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/mm": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "投稿即视为自动报名审稿；拒绝审稿的作者，其投稿可能被直接拒稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Please note that by submitting papers authors automatically volunteer to review other ACM MM’26 papers.",
+     "url": "https://2026.acmmm.org/site/cfp-guidelines.html",
+     "year": 2026
+    },
+    {
+     "quote": "Paper submissions must conform with the “double-blind” review policy.",
+     "url": "https://2026.acmmm.org/site/cfp-guidelines.html",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/mmasia": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least three reviewers, adhering to the reviewer guidelines.",
+     "url": "https://mmasia2025.org/regular_papers",
+     "year": 2025
+    },
+    {
+     "quote": "Blinding: Paper submissions must conform with the “double-blind” review policy.",
+     "url": "https://mmasia2025.org/regular_papers",
+     "year": 2025
+    }
+   ]
+  },
+  "CG/mmm": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Special Session papers will be included in the MMM 2027 proceedings and will follow the same formatting, length, anonymisation, and double-blind review guidelines as regular papers.",
+     "url": "https://www.mmm2027.net/call_for_special_sessions.html",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/ncmmsc": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Double-Blind Review Policy",
+     "url": "https://www.ncmmsc.org.cn/en/tgzn/",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/pacificvis": {
+   "mode": "unknown",
+   "blind": "mixed",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Optional single-blind - reviewers’ identities are not revealed.",
+     "url": "https://pacificvis2026.github.io/paper-submission-guidelines.html",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/pg": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "➤Review: The submission will be reviewed by the committee members and need to be anonymized.",
+     "url": "https://pacificgraphics2026.github.io/cfp.html",
+     "year": 2026
+    },
+    {
+     "quote": "The review process is doubly anonymous.",
+     "url": "https://pacificgraphics2026.github.io/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/sca": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by an international program committee for technical quality, novelty, significance, and clarity.",
+     "url": "https://computeranimation.org/instructions.html",
+     "year": 2026
+    },
+    {
+     "quote": "The SCA paper program uses dual-anonymous reviewing, so please remove all personal data, such as author names and affiliation from all your submission files.",
+     "url": "https://computeranimation.org/instructions.html",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/sgp": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submitted papers undergo a two-stage review process, involving dual-anonymous assessment by carefully selected reviewers from the technical papers committee.",
+     "url": "https://sgp26.org/submit/",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/sig": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The committee members and external reviewers do not know the identity of the authors, and the authors do not know the identity of the reviewers.",
+     "url": "https://s2026.siggraph.org/technical-papers-submissions-faq/",
+     "year": 2026,
+     "via": "search"
+    }
+   ]
+  },
+  "CG/siga": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The three tertiary reviewers will see the author rebuttals and will participate in discussions about the paper.",
+     "url": "https://asia.siggraph.org/2026/submissions/technical-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "We use double-blind reviewing.",
+     "url": "https://asia.siggraph.org/2026/submissions/technical-papers/ethics-of-review-and-review-instructions/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/slt": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The Technical Program Committee worked diligently to ensure that every paper received at least three reviews.",
+     "url": "https://attend.ieee.org/slt-2026/authors-instructions/",
+     "year": 2026
+    },
+    {
+     "quote": "The review process is double-blind.",
+     "url": "https://attend.ieee.org/slt-2026/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/smi": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions will undergo a rigorous double-blind peer-review process conducted by",
+     "url": "https://smiconf.github.io/2027/",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/spm": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "SPM 2027 uses double-blind review.",
+     "url": "https://easychair.org/cfp/spm-2027",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/vinci": {
+   "mode": "invited",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All submissions will be strictly peer-reviewed by at least three members of our international program committee.",
+     "url": "https://vinci-symp.org/submissions.html",
+     "year": 2026
+    }
+   ]
+  },
+  "CG/vis": {
+   "mode": "may_ask",
+   "blind": "mixed",
+   "rebuttal": true,
+   "note": "鼓励（非强制）每篇投稿从作者中提名一位合格审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "We encourage each paper to nominate a qualified reviewer from their authors.",
+     "url": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines",
+     "year": 2027
+    },
+    {
+     "quote": "Submissions may be either single-blind or double-blind.",
+     "url": "https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines",
+     "year": 2027
+    }
+   ]
+  },
+  "CG/vr": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "所有资深作者都应报名审稿，严重失责可能导致自己的投稿被直接拒稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Unless serving IEEE VR 2027 in another capacity, ALL SENIOR AUTHORS are expected to volunteer as reviewers and perform their duties in a timely and responsive fashion.",
+     "url": "https://ieeevr.org/2027/contribute/papers/",
+     "year": 2027
+    },
+    {
+     "quote": "IEEE VR uses a DOUBLE-BLIND review process.",
+     "url": "https://ieeevr.org/2027/contribute/papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "CT/cade": {
+   "mode": "invited",
+   "blind": "single",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The Program Committee Chairs may solicit further reviews after the rebuttal period.",
+     "url": "https://fscd-cade.science.ru.nl/calls/papers-cade",
+     "year": 2027
+    },
+    {
+     "quote": "We adopt a single blind review process, allowing authors to include their names and affiliations in the submission.",
+     "url": "https://fscd-cade.science.ru.nl/calls/papers-cade",
+     "year": 2027
+    }
+   ]
+  },
+  "CT/cav": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须有一位资深作者登记为候补审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "For each paper, at least one senior author must register as a reserve reviewer unless exempt under the criteria below.",
+     "url": "https://conferences.i-cav.org/2027/submission-instructions/",
+     "year": 2027
+    },
+    {
+     "quote": "Double-Blind Submissions (regular papers)",
+     "url": "https://conferences.i-cav.org/2027/submission-instructions/",
+     "year": 2027
+    }
+   ]
+  },
+  "CT/ccc": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "(Author and institution information will be uploaded separately on the submission site.) The purpose of this double-blind process is to help PC members and external reviewers come to a judgment about the paper without unconscious bias, and is not intended to make it impossible for them to discover who the authors are.",
+     "url": "https://computationalcomplexity.org/Archive/2026/cfp.html",
+     "year": 2026
+    },
+    {
+     "quote": "The conference will employ a lightweight double-blind",
+     "url": "https://computationalcomplexity.org/Archive/2026/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "CT/cocoon": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The conference employs a lightweight double-blind reviewing process.",
+     "url": "https://event.ntu.edu.sg/cocoon2026/pages/call-for-papers",
+     "year": 2026
+    }
+   ]
+  },
+  "CT/concur": {
+   "mode": "invited",
+   "blind": "single",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The paper may be supplemented with a clearly marked appendix, which will be reviewed at the discretion of the program committee.",
+     "url": "https://conferences.au.dk/confest2025/concur/call-for-papers",
+     "year": 2025
+    },
+    {
+     "quote": "Submissions follow a single-blind process.",
+     "url": "https://confest-2026.github.io/concur/call-for-papers",
+     "year": 2026
+    }
+   ]
+  },
+  "CT/esa": {
+   "mode": "invited",
+   "blind": "single",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The purpose of the double-blind reviewing is to help PC members and external reviewers come to an initial judgement about the paper without bias.",
+     "url": "https://algo-conference.org/2025/esa/",
+     "year": 2025
+    },
+    {
+     "quote": "The conference will employ a single-blind reviewing process.",
+     "url": "https://algo-conference.org/2026/esa/",
+     "year": 2026
+    }
+   ]
+  },
+  "CT/fmcad": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 4 位",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "FMCAD employs a rigorous peer-review process and each submission will be reviewed by at least four members of the program committee.",
+     "url": "https://fmcad.forsyte.at/FMCAD26/cfp",
+     "year": 2026
+    },
+    {
+     "quote": "The review process is single-blind.",
+     "url": "https://fmcad.forsyte.at/FMCAD26/cfp",
+     "year": 2026
+    }
+   ]
+  },
+  "CT/focs": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The purpose of this double-blind process is to help PC members and external reviewers come to an initial judgment about the paper without bias, and not to make it impossible for them to discover who the authors are if they were to try.",
+     "url": "https://sanjeevkhanna.org/FOCS2026_CFP.html",
+     "year": 2026
+    },
+    {
+     "quote": "FOCS 2026 will use double-blind reviewing.",
+     "url": "https://sanjeevkhanna.org/FOCS2026_CFP.html",
+     "year": 2026
+    }
+   ]
+  },
+  "CT/fscd": {
+   "mode": "invited",
+   "blind": "single",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The Program Committee Chairs may solicit further reviews after the rebuttal period.",
+     "url": "https://fscd-cade.science.ru.nl/calls/papers-cade",
+     "year": 2027
+    },
+    {
+     "quote": "We adopt a single blind review process, allowing authors to include their names and affiliations in the submission.",
+     "url": "https://fscd-cade.science.ru.nl/calls/papers-cade",
+     "year": 2027
+    }
+   ]
+  },
+  "CT/hscc": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Papers will be reviewed by a single, unified program committee that will bring forth expertise in many areas of CPS.",
+     "url": "https://www.isis.vanderbilt.edu/events/hscciccps-2026",
+     "year": 2026
+    },
+    {
+     "quote": "Double Blind Review Process",
+     "url": "https://hscc.acm.org/2025/",
+     "year": 2025
+    }
+   ]
+  },
+  "CT/icalp": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "作者应按投稿数量的比例参与审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The authors are expected to contribute to reviewing, in proportion to the number of papers they submit, subject to relevant expertise and conflicts of interest.",
+     "url": "https://icalp.uj.edu.pl/track-b/",
+     "year": 2027
+    },
+    {
+     "quote": "The conference will employ a lightweight double-blind reviewing process.",
+     "url": "https://icalp.uj.edu.pl/track-b/round-1/",
+     "year": 2027
+    }
+   ]
+  },
+  "CT/ijcar": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2024,
+   "evidence": [
+    {
+     "quote": "The PC chairs may solicit further reviews after the rebuttal period.",
+     "url": "https://merz.gitlabpages.inria.fr/2024-ijcar/post/call-for-papers",
+     "year": 2024
+    }
+   ]
+  },
+  "CT/isaac": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "To reduce bias in the reviewing process, ISAAC 2025 will implement double-blind reviewing.",
+     "url": "https://isaac2025.csie.ncku.edu.tw/call-for-papers/",
+     "year": 2025
+    }
+   ]
+  },
+  "CT/isit": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "ISIT 2027 uses a single-anonymous peer-review process.",
+     "url": "https://2027.ieee-isit.org/conference-paper",
+     "year": 2027
+    }
+   ]
+  },
+  "CT/lics": {
+   "mode": "invited",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The paper must be in English and provide sufficient detail to allow the program committee to assess the merits of the paper.",
+     "url": "https://lics.siglog.org/lics27/cfp.php",
+     "year": 2027
+    },
+    {
+     "quote": "LICS 2027 submissions will be single-blind, i.e., submissions will not be anonymous.",
+     "url": "https://lics.siglog.org/lics27/cfp.php",
+     "year": 2027
+    }
+   ]
+  },
+  "CT/sat": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The reviewing process for SAT 2027 is single-blind.",
+     "url": "https://satisfiability.org/SAT27/pages/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "CT/setta": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The review process is double-blind and each submission will be reviewed by at least three members of the technical program committee.",
+     "url": "https://www.setta2026.sg/home/call-for-papers",
+     "year": 2026
+    },
+    {
+     "quote": "SETTA 2026 employs double-blind reviewing.",
+     "url": "https://www.setta2026.sg/home/call-for-papers",
+     "year": 2026
+    }
+   ]
+  },
+  "CT/socg": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The purpose of lightweight double-blind reviewing is to help PC members and external reviewers come to an initial judgment about the paper without bias, not to make it impossible for them to discover the authors if they were to try.",
+     "url": "https://cgweek26.computational-geometry.org/contribute/",
+     "year": 2026
+    },
+    {
+     "quote": "Double Blind and PC submissions",
+     "url": "https://cgweek26.computational-geometry.org/contribute/",
+     "year": 2026
+    }
+   ]
+  },
+  "CT/soda": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The double-blind process is meant to help PC members and external reviewers come to an initial judgment about the paper without bias.",
+     "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/submissions/",
+     "year": 2027,
+     "via": "search"
+    }
+   ]
+  },
+  "CT/stoc": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Double-blind reviewing; submissions are disclosed only to the committee and the sub-referees it chooses.",
+     "url": "https://acm-stoc.org/stoc2026/stoc2026-cfp.html",
+     "year": 2026,
+     "via": "search"
+    }
+   ]
+  },
+  "DB/adma": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "Papers will go through a full peer review process in a double-blind manner.",
+     "url": "https://adma2025.github.io",
+     "year": 2025
+    }
+   ]
+  },
+  "DB/apweb": {
+   "mode": "invited",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The Program Committee will pay particular attention to both when reviewing submissions.",
+     "url": "https://conferences.sigappfr.org/apweb2027/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/chiir": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least three reviewers and a meta reviewer.",
+     "url": "https://chiir2027.github.io/full-papers.html",
+     "year": 2027
+    },
+    {
+     "quote": "The full, perspective, short, demo, and resource paper review process is double-blind.",
+     "url": "https://chiir2027.github.io/short-papers.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/cidr": {
+   "mode": "invited",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions will be reviewed by the program committee",
+     "url": "https://www.cidrdb.org/cidr2027/cfp.html",
+     "year": 2027
+    },
+    {
+     "quote": "CIDR is a single-blind conference.",
+     "url": "https://www.cidrdb.org/cidr2027/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/cikm": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "每篇投稿须提名至少一位作者审稿，不提名会直接拒稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Authors of each submission to CIKM 2026 are required to nominate at least one of the authors of each submission, for reviewing some papers.",
+     "url": "https://cikm2026.diag.uniroma1.it/applied-research-papers/",
+     "year": 2026
+    },
+    {
+     "quote": "Anonymity: CIKM follows a double-blind review process.",
+     "url": "https://cikm2026.diag.uniroma1.it/full-research-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "DB/clef": {
+   "mode": "invited",
+   "reviewers": "3 位",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "Papers will be peer-reviewed by 3 members of the programme committee in two stages.",
+     "url": "https://clef2025.clef-initiative.eu/index.php?page=Pages/cfp.html",
+     "year": 2025
+    }
+   ]
+  },
+  "DB/dasfaa": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submissions will be reviewed by the committee.",
+     "url": "https://dasfaa2027.github.io/CallforPhDForum/list.htm",
+     "year": 2027
+    },
+    {
+     "quote": "DASFAA 2027 employs a double-blind review process.",
+     "url": "https://dasfaa2027.github.io/CallforResearchTrack/list.htm",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/dexa": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submitted papers will be blind peer reviewed by at least three members of the international program committee and carefully evaluated based on originality, significance, technical soundness, and clarity of exposition.",
+     "url": "https://www.dexa.org/2026/papers-submission.html",
+     "year": 2026
+    },
+    {
+     "quote": "DEXA 2026 follows a single-blind review policy.",
+     "url": "https://www.dexa.org/2026/dexa2026.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DB/ecir": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Please do not cite your technical report and make effort to avoid any issues that may harm the double-blindness of your submission.",
+     "url": "https://ecir2027.co.uk/call-for-full-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/er": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each paper admitted to the review process will be reviewed by at least three committee members in a double-blind process, with a meta-review provided by a program board member.",
+     "url": "https://www.er2026.org/cfp.html",
+     "year": 2026
+    },
+    {
+     "quote": "ER 2026 follows a double-blind review process.",
+     "url": "https://www.er2026.org/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DB/eswc": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "If you are unsure if something is a breach of the dual anonymous",
+     "url": "https://2027.eswc-conferences.org/guidelines/review/",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/icde": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "ICDE 2027 papers will be reviewed by at least 3 reviewers.",
+     "url": "https://icde2027.github.io/cf-research-papers.html",
+     "year": 2027
+    },
+    {
+     "quote": "Single-blind anonymity: Submissions are reviewed in a single-blind manner.",
+     "url": "https://icde2027.github.io/cf-research-papers.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/icdm": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "will be reviewed by the Program Committee and evaluated on the basis of originality, significance",
+     "url": "https://icdm2027-website.onrender.com/cfp/",
+     "year": 2027
+    },
+    {
+     "quote": "Anonymity: Double-blind review — submissions must be anonymized",
+     "url": "https://icdm2027-website.onrender.com/cfp/",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/ictir": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "ICTIR will employ a lightweight double-blind reviewing process.",
+     "url": "https://sigir-ictir.github.io/ictir2026/cfp",
+     "year": 2026
+    }
+   ]
+  },
+  "DB/iswc": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "evidence": [
+    {
+     "quote": "Each paper will be reviewed by at least three committee members, with a meta-review provided by a senior member.",
+     "url": "https://iswc.umbc.edu/call-for-research-track-papers/"
+    },
+    {
+     "quote": "Submissions are dual anonymous, i.e, both authors and reviewers are anonymous.",
+     "url": "https://iswc.umbc.edu/call-for-research-track-papers/"
+    }
+   ]
+  },
+  "DB/pakdd": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All papers will be double-blind reviewed by the Program Committee based on technical quality, relevance to PAKDD, originality, significance, and presentation quality.",
+     "url": "https://www.pakdd2027.org/pages/calls/authors-kit",
+     "year": 2027
+    },
+    {
+     "quote": "Submissions are double-blind and limited to 12 pages, including references.",
+     "url": "https://www.pakdd2027.org/pages/calls/applied",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/pkdd": {
+   "mode": "may_ask",
+   "blind": "double",
+   "note": "每篇投稿须提供一位有博士学位的作者邮箱作为候选程序委员，可能被要求审稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Authors of submitted papers agree to provide the email address of at least one author who holds a PhD to be a potential PC member for ECML PKDD 2025 and may be asked to review papers or perform emergency review for the conference if we have many more submissions than expected.",
+     "url": "https://ecmlpkdd.org/2026/submissions-research-track/",
+     "year": 2026
+    },
+    {
+     "quote": "Double-blind Review",
+     "url": "https://ecmlpkdd.org/2026/submissions-research-track/",
+     "year": 2026
+    }
+   ]
+  },
+  "DB/pods": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2028,
+   "evidence": [
+    {
+     "quote": "However, an appendix will be read at the discretion of the program committee.",
+     "url": "https://2028.sigmod.org/calls/pods-research/",
+     "year": 2028
+    },
+    {
+     "quote": "Double-anonymity (see Anonymity Requirements)",
+     "url": "https://2028.sigmod.org/calls/sigmod-research/",
+     "year": 2028
+    }
+   ]
+  },
+  "DB/recsys": {
+   "mode": "may_ask",
+   "note": "每篇投稿须指定一位合格合作者作为候选审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "To help maintain a sustainable and high-quality reviewing process, each submission must designate one qualified co-author as a potential reviewer by the paper submission deadline.",
+     "url": "https://recsys.acm.org/recsys27/call/",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/sdm": {
+   "mode": "unknown",
+   "blind": "double",
+   "evidence": [
+    {
+     "quote": "Review will be triple blind: submissions must be anonymized.",
+     "url": "https://groups.google.com/g/ML-news/c/K0gI_9aldQg"
+    }
+   ]
+  },
+  "DB/sigir": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "长文轨道每篇投稿须提名一位作者担任程序委员，预计审 5 篇。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Full Paper Track submissions must nominate one author to serve as a PC member for each submitted paper.",
+     "url": "https://sigir2027.org/pages/policies.html",
+     "year": 2027
+    },
+    {
+     "quote": "All reviewing will be double-anonymous.",
+     "url": "https://sigir2027.org/pages/submit-full.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/sigir-ap": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The review process is double-anonymized.",
+     "url": "https://www.sigir-ap.org/sigir-ap-2024-test//call-for-papers",
+     "year": 2026
+    }
+   ]
+  },
+  "DB/sigkdd": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须提名至少一位合格作者审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Every submission must nominate at least one author who is a qualified reviewer (i.e., authors with at least three papers in KDD or other related conferences).",
+     "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "The review process for the research track will be double-blind.",
+     "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/sigmod": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "同一轮投 3 篇的作者可能被邀请审稿；拒绝则最后一篇直接拒稿。",
+   "year": 2028,
+   "evidence": [
+    {
+     "quote": "Authors submitting three papers in a cycle may be invited to join the PC as a reviewer; if they decline, their last paper will be desk rejected.",
+     "url": "https://2028.sigmod.org/calls/sigmod-research/",
+     "year": 2028
+    },
+    {
+     "quote": "Double-anonymity (see Anonymity Requirements)",
+     "url": "https://2028.sigmod.org/calls/sigmod-research/",
+     "year": 2028
+    }
+   ]
+  },
+  "DB/sstd": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All tracks are single-blind:",
+     "url": "https://sstdconf27.github.io/calls.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/vldb": {
+   "mode": "may_ask",
+   "blind": "single",
+   "rebuttal": true,
+   "note": "主编可能从投稿时提名的作者中抽调审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "More specifically, every submission must nominate at least one of its own authors who is a qualified reviewer (i.e., authors with at least two previous research papers in",
+     "url": "https://www.vldb.org/2027/submission-guidelines.html",
+     "year": 2027
+    },
+    {
+     "quote": "VLDB is a single-blind conference.",
+     "url": "https://www.vldb.org/2027/submission-guidelines.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DB/wisa": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2024,
+   "evidence": [
+    {
+     "quote": "The PC members and referees who review the paper will not know the identity of the authors.",
+     "url": "https://tc.ccf.org.cn/tcis/qkjhy/2021-03-12/730450.shtml",
+     "year": 2024
+    },
+    {
+     "quote": "Submitted papers will undergo a double-blind reviewing process.",
+     "url": "https://tc.ccf.org.cn/tcis/qkjhy/2021-03-12/730450.shtml",
+     "year": 2024
+    }
+   ]
+  },
+  "DB/wise": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submitted papers will undergo a “double-blind” review process, coordinated by the Program Committee.",
+     "url": "https://conferences.sigappfr.org/wise2026/call-for-papers/",
+     "year": 2026
+    },
+    {
+     "quote": "WISE is following the double-blind peer review principle.",
+     "url": "https://conferences.sigappfr.org/wise2026/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "DB/wsdm": {
+   "mode": "invited",
+   "blind": "mixed",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each manuscript will be reviewed by at least three PC members and a senior PC member.",
+     "url": "https://wsdm-conference.org/2027/cffp.html",
+     "year": 2027
+    },
+    {
+     "quote": "WSDM 2027 will use a combination of single-blind reviewing and double-blind reviewing.",
+     "url": "https://wsdm-conference.org/2027/cffp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/apsys": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Reviewing is double blind.",
+     "url": "https://apsys26.github.io/call_for_papers.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/asap": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "All papers will be reviewed by at least three members of the program committee, with a double-blind review process.",
+     "url": "https://2025.asap-conf.org/call-for-papers/",
+     "year": 2025
+    }
+   ]
+  },
+  "DS/aspdac": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "in order to perform a double-blind review.",
+     "url": "https://www.aspdac.com/aspdac2025/author/technical_paper/index.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/asplos": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "If, during the rapid review round, we determine that there is not sufficient expertise within the PC and ERC to review the work, we will promptly return the paper so you can resubmit it elsewhere without being delayed by a full review cycle.",
+     "url": "https://www.asplos-conference.org/asplos2027/cfp/",
+     "year": 2027
+    },
+    {
+     "quote": "ASPLOS employs a double-blind review process, keeping author identities concealed from reviewers and vice versa.",
+     "url": "https://www.asplos-conference.org/asplos2027/cfp/",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/atc": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Reviewing will be done mostly by members of the program committee.",
+     "url": "https://atc.sigops.org/2027/call-for-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "ATC uses double-blind reviewing.",
+     "url": "https://atc.sigops.org/2027/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/ccgrid": {
+   "mode": "invited",
+   "reviewers": "至少 2 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "To qualify for publication, all accepted papers must be peer reviewed by at least two reviewers.",
+     "url": "https://hpcclab.org/?page_id=1836",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/cf": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "As the review process is double-blind, the removal of all identifying information from paper submissions is required (e.g., cite own (previous) work in the third person, avoid references to machines and/or systems that can identify the paper authors, etc.).",
+     "url": "https://www.computingfrontiers.org/2027/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/cgo": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Papers are to be submitted for double-blind review.",
+     "url": "https://2027.cgo.org/track/cgo-2027-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/cluster": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "IEEE Cluster 2026 follows a dual-anonymous review process.",
+     "url": "https://clustercomp.org/2026/papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/codesisss": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submitted manuscripts must be double blind.",
+     "url": "https://esweek.org/emsoft_cfp/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/dac": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submissions that reveal the authors’ identities will be desk-rejected and will not be reviewed by the TPC.",
+     "url": "https://dac.com/2026/research-manuscript-submissions",
+     "year": 2026
+    },
+    {
+     "quote": "Then DAC manuscripts undergo a double-blind review process; i.e., the identity of authors and reviewers is only known to the TPC Chair.",
+     "url": "https://dac.com/2026/research-manuscript-submissions",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/date": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The DATE Sponsors Committee supervises the overall structure and operations of the conference; the Executive Committee designs and implement the yearly programme of the conference, and the Technical Programme Committee is dedicated to developing reviews and select the research manuscripts to be published at the conference.",
+     "url": "https://www.date-conference.com/call-for-papers",
+     "year": 2027
+    },
+    {
+     "quote": "DATE follows a double-blind review process.",
+     "url": "https://www.date-conference.com/call-for-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/europar": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All papers will be peer-reviewed using a single-blind peer-review process by at least three members of the program committee.",
+     "url": "https://2024.euro-par.org/calls/whpc-session",
+     "year": 2024
+    },
+    {
+     "quote": "All submissions will undergo rigorous single-blind peer review.",
+     "url": "https://2026.euro-par.org/calls/papers",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/eurosys": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions will be treated as confidential, and reviewing will be done mostly by members of the program committee, with limited use of outside reviewers.",
+     "url": "https://2027.eurosys.org/cfp.html",
+     "year": 2027
+    },
+    {
+     "quote": "Anonymization: The review process is double-blind, meaning that the authors' identities will be concealed from the reviewers and vice versa.",
+     "url": "https://2027.eurosys.org/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/fast": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2028,
+   "evidence": [
+    {
+     "quote": "Blind reviewing of all papers will be done by the Program Committee, assisted by outside referees when necessary.",
+     "url": "https://www.usenix.org/conference/fast28/call-for-papers",
+     "year": 2028
+    },
+    {
+     "quote": "Double-Blind Policy: Authors must not be identified in the submissions, either explicitly or by implication.",
+     "url": "https://www.usenix.org/conference/fast28/call-for-papers",
+     "year": 2028
+    }
+   ]
+  },
+  "DS/fccm": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "FCCM uses a double-blind review system.",
+     "url": "https://www.fccm.org/call-for-papers-2027/",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/fpga": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The FPGA Symposium uses a double-blind reviewing system.",
+     "url": "https://www.isfpga.org/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/fpt": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The submissions will be reviewed by members of the FPT program committee.",
+     "url": "https://fpt2026.uark.edu/call-for-phd-forum/",
+     "year": 2026
+    },
+    {
+     "quote": "Manuscripts must not identify authors or their affiliations for double-blind review.",
+     "url": "https://fpt2026.uark.edu/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/hipeac": {
+   "mode": "invited",
+   "note": "期刊先行：论文由 ACM TACO 期刊评审录用后再到会议报告，会议本身不单独审稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All applicants who submit their paper to the open-access journal Transactions on Architecture and Code Optimization (ACM TACO) by 1 June 2025 and whose paper is accepted will be invited to present their paper at HiPEAC 2026.",
+     "url": "https://www.hipeac.net/news/7094/hipeac-2026-call-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/hotchips": {
+   "mode": "invited",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Regular presentation and poster submissions are evaluated by the Program Committee on the basis of: performance of the device(s), degree of innovation, use of advanced technology, potential market significance and anticipated interest to the audience.",
+     "url": "https://hc2026.hotchips.org/call_for_contrib/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/hotstorage": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The review process is double-blind.",
+     "url": "https://www.hotstorage.org/2026/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/hpca": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须指定一位资深作者，可能被要求加入轻量程序委员会（最多审 6 篇）。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each paper must designate a senior author that may be asked to serve as a light PC member (reviewing no more than 6 papers) if not already on the PC.",
+     "url": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference",
+     "year": 2027
+    },
+    {
+     "quote": "However, please do recognize that these submissions can cause issues with the double-blind review process.",
+     "url": "https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/hpcc": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All submissions will undergo a single-blind peer-review process and will be evaluated on the basis of their technical quality, originality, significance, and relevance to the conference.",
+     "url": "https://ieee-hyper-intelligence.org/2026/hpcc/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/hpdc": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "If submission volume is high, PC members may assess each submission's fit to HPDC based on its first two pages (title, abstract, and introduction).",
+     "url": "https://hpdc.sci.utah.edu/2027/calls-cfp.html",
+     "year": 2027
+    },
+    {
+     "quote": "The two pages of the AD/AE appendix should respect the double-blind policy.",
+     "url": "https://hpdc.sci.utah.edu/2027/calls-cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/ica3pp": {
+   "mode": "invited",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Papers will be selected based on their originality, significance, timeliness, relevance, and clarity of presentation assessed by at least three reviewers.",
+     "url": "https://hpcn.exeter.ac.uk/ica3pp2026/call4paper.php",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/iccad": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Adding author names and affiliations (for double-blind submissions)",
+     "url": "https://iccad.com/2026/final-author-instructions",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/iccd": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The papers will be reviewed by members of the ICCD program committee.",
+     "url": "https://www.iccd-conf.com/2026/Call_for_PhD_Forum.html",
+     "year": 2026
+    },
+    {
+     "quote": "Submissions are double-blind; all information identifying authors should be removed.",
+     "url": "https://www.iccd-conf.com/2026/Call_for_papers.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/icdcs": {
+   "mode": "invited",
+   "reviewers": "至少 2 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "In Round 1, each paper will be reviewed by at least two reviewers, and papers with all negative reviews will be rejected.",
+     "url": "https://icdcs2027.icdcs.org/calls/call-for-research-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/icpads": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2024,
+   "evidence": [
+    {
+     "quote": "We use single-blind policy.",
+     "url": "https://attend.ieee.org/icpads/paper-submission/",
+     "year": 2024
+    }
+   ]
+  },
+  "DS/icpp": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The purpose of this process is to help the Program Committee and external reviewers come to a judgment about the paper without bias, not to make it impossible for them to discover the authors if they were to try.",
+     "url": "https://icpp2026.github.io/call-for-papers/",
+     "year": 2026
+    },
+    {
+     "quote": "The review process is double-anonymous, so submissions should not reveal the identity of the authors.",
+     "url": "https://icpp2026.github.io/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/ics": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions, both abstracts and papers, should be prepared for double-blind review without author names or",
+     "url": "https://klab-ai3.github.io/ics2027/submission-guidelines.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/iiswc": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "We hope to draw most reviewers from the program committee, but others from the community",
+     "url": "https://iiswc.org/iiswc2026/policies.html",
+     "year": 2026
+    },
+    {
+     "quote": "Double-blind submission guidelines apply to the submissions in both categories.",
+     "url": "https://iiswc.org/iiswc2025/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/ipdps": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitted manuscripts will be reviewed by the Program Committee under a double-anonymous, two-round review process.",
+     "url": "https://www.ipdps.org/ipdps2027/2027-call-for-papers.html",
+     "year": 2027
+    },
+    {
+     "quote": "The program committee will use a double-anonymous review process.",
+     "url": "https://www.ipdps.org/ipdps2027/2027-call-for-papers.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/isca": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须有一位资深作者登记为候补审稿人，投稿量超预期时启用。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "To prepare for the possibility of a higher volume of submissions, we require at least one senior author (as defined above) per paper must register as a reserve reviewer (unless exempt under the criteria below).",
+     "url": "https://iscaconf.org/isca2027/submit/callforpapers.php",
+     "year": 2027
+    },
+    {
+     "quote": "Reviewing will be double blind.",
+     "url": "https://iscaconf.org/isca2027/submit/guidelines.php",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/iscas": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "ISCAS is NOT double-blind review this year.",
+     "url": "https://2026.ieee-iscas.org/authors/author-instructions.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/ispa": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Anonymity: All submitted papers will be reviewed under a single-blind peer review process.",
+     "url": "https://ieee-ai-for-science.org/2026/ispa/cfp.php",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/itc": {
+   "mode": "unknown",
+   "blind": "single",
+   "evidence": [
+    {
+     "quote": "(Double blind review is not required).",
+     "url": "https://www.computer.org/conferences/itc-cfp"
+    }
+   ]
+  },
+  "DS/micro": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "We hope to draw most reviewers from the program committee, but others from the community may also write reviews.",
+     "url": "https://microarch.org/micro59/submit/guidelines.php",
+     "year": 2026
+    },
+    {
+     "quote": "All submissions will undergo a rigorous double-blind peer-review process.",
+     "url": "https://microarch.org/micro59/submit/papers.php",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/msst": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Short papers must be complete work, not “Work-in-progress.” The review process is double-blind.",
+     "url": "https://msstconference.org/2026/research-cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/pact": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Paper Round: Submissions are reviewed by a committee.",
+     "url": "https://pact2026.github.io/",
+     "year": 2026
+    },
+    {
+     "quote": "Ensure anonymity in the PDF (double-blind submission).",
+     "url": "https://pact2026.github.io/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/performance": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "PC members and other reviewers are expected not to attempt to deanonymize papers actively.",
+     "url": "https://performance2025.sciencesconf.org/page/call_for_papers?lang=en",
+     "year": 2025
+    },
+    {
+     "quote": "All submissions will be reviewed using a double-blind review process.",
+     "url": "https://performance2026.github.io/call/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/podc": {
+   "mode": "invited",
+   "blind": "single",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "PC members and sub-reviewers may use AI tools to assist in reviewing submissions.",
+     "url": "https://www.podc.org/podc2027/call-for-papers/",
+     "year": 2026
+    },
+    {
+     "quote": "Submissions are not anonymous: the names and affiliations of authors must be included.",
+     "url": "https://www.podc.org/podc2027/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/ppopp": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The purpose of this process is to help the PC and external reviewers come to an initial judgment about the paper without bias, not to make it impossible for them to discover the authors if they were to try.",
+     "url": "https://ppopp27.sigplan.org/track/PPoPP-2027-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "Authors with further questions on double-blind reviewing are encouraged to contact the Program Chairs by email.",
+     "url": "https://ppopp26.sigplan.org/track/PPoPP-2026-papers",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/rtas": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "If the number of submissions exceeds the program committee’s reviewing capacity, we may use a two-round review process.",
+     "url": "https://2027.rtas.org/cfp",
+     "year": 2027
+    },
+    {
+     "quote": "Double-Anonymous Review Requirements",
+     "url": "https://2027.rtas.org/submission",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/sc": {
+   "mode": "invited",
+   "blind": "double",
+   "evidence": [
+    {
+     "quote": "Papers are peer-reviewed by a committee of experts.",
+     "url": "https://sc26.supercomputing.org/?p=449"
+    },
+    {
+     "quote": "The peer review process is double-anonymous for the paper and potentially double-open for the Appendices.",
+     "url": "https://sc26.supercomputing.org/?p=449"
+    }
+   ]
+  },
+  "DS/sec": {
+   "mode": "unknown",
+   "rebuttal": true,
+   "evidence": []
+  },
+  "DS/sigmetrics": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "每篇投稿须提名一位资深合作者审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "We require all submissions to nominate one senior co-author to serve as a referee for some SIGMETRICS papers.",
+     "url": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html",
+     "year": 2027
+    },
+    {
+     "quote": "Details omitted for double anonymous reviewing.\"",
+     "url": "https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/socc": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须有一位资深作者登记为候补审稿人，投稿量超预期时启用。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "For every submitted paper, at least one senior author must register as a reserve reviewer, unless exempt under the criteria outlined below.",
+     "url": "https://acmsocc.org/2026/papers.html",
+     "year": 2026
+    },
+    {
+     "quote": "Reviewing for Industry papers is transparent with respect to the company/product, but dual anonymous with respect to the authors.",
+     "url": "https://acmsocc.org/2026/papers.html",
+     "year": 2026
+    }
+   ]
+  },
+  "DS/spaa": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Blind reviewing of papers will be done by the program committee, assisted by outside referees.",
+     "url": "https://spaa.acm.org/submission-guidelines/",
+     "year": 2027
+    },
+    {
+     "quote": "Papers must be submitted for double-blind review.",
+     "url": "https://spaa.acm.org/submission-guidelines/",
+     "year": 2027
+    }
+   ]
+  },
+  "DS/systor": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The program committee will review submissions in a double-blind manner.",
+     "url": "https://www.systor.org/2025/cfp/",
+     "year": 2026
+    }
+   ]
+  },
+  "HI/assets": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "peer-reviewed by an international Program Committee.",
+     "url": "https://assets26.sigaccess.org/call_for_papers.html",
+     "year": 2026
+    },
+    {
+     "quote": "The ASSETS review process is double anonymous, meaning that authors will not see the identity of reviewers, reviewers will not see the identity of authors, and, in turn, reviewers will not see the identity of other reviewers.",
+     "url": "https://assets26.sigaccess.org/updates.html",
+     "year": 2026
+    }
+   ]
+  },
+  "HI/chi": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿时须填写承诺审稿的作者名单；副主席也会从库外另请审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At submission, you will provide your paper along with (a) review responsibility slots naming authors who commit to review, each with an ORCID (and, ideally, a DBLP URL), (b) paper descriptors that characterize the paper’s topic and methods, and (c) reviewing expertise on each authoring reviewer’s profile.",
+     "url": "https://chi2027.acm.org/authors/papers/papers-review-process/",
+     "year": 2027
+    },
+    {
+     "quote": "Your submission must be anonymized; please ensure that your submission conforms to the Anonymization Policy.",
+     "url": "https://chi2027.acm.org/authors/papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/cscw": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "作者须同意承担审稿量（可在合作者间分摊），否则直接拒稿。",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "If the authors do not agree to review, the paper will be desk rejected.",
+     "url": "https://cscw.acm.org/2026/papers.html",
+     "year": 2026
+    },
+    {
+     "quote": "The scope statement should be fully anonymized to ensure the double-blind review process – see section on anonymous review policy below.",
+     "url": "https://cscw.acm.org/2025/index.php/submit-papers/",
+     "year": 2025
+    }
+   ]
+  },
+  "HI/cscwd": {
+   "mode": "invited",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be reviewed by program committee members and selected based on their originality, significance, relevance, and clarity of presentation.",
+     "url": "https://cscwd2027.dailyeliteevents.com.au/",
+     "year": 2027
+    },
+    {
+     "quote": "The review process is single-blind, so manuscripts should include all authors and their affiliations.",
+     "url": "http://2026.cscwd.org",
+     "year": 2026
+    }
+   ]
+  },
+  "HI/dis": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "每篇投稿的作者须报名承担 3 份审稿，不报名可能直接拒稿；实际分配由副主席决定。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Volunteering to review is mandatory, and not doing so may result in a desk-reject of the authors’ submitted submission.",
+     "url": "https://dis.acm.org/2027/call-for-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "In order to ensure the fairness of the reviewing process, DIS uses “double blind” anonymous reviews, where external reviewers do not know the identity of authors, and authors do not know the identity of external reviewers.",
+     "url": "https://dis.acm.org/2026/papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/ecscw": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 2 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Papers usually go through at least two review rounds.",
+     "url": "https://ecscw.eusset.eu/2027/submissions/journal-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "Up to 8,000 wordsDouble-blind",
+     "url": "https://ecscw.eusset.eu/2027/submissions/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/gi": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submissions will be reviewed by at least three reviewers.",
+     "url": "https://conferences.graphicsinterface.org/2027/submissions/",
+     "year": 2027
+    },
+    {
+     "quote": "Submissions are single-blind, meaning submissions are not anonymized (authors and institutions are shown) but reviewer identities are not known.",
+     "url": "https://conferences.graphicsinterface.org/2027/submissions/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/hicss": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each manuscript must receive at least 3 reviews.",
+     "url": "https://hicss.hawaii.edu/minitrack-chairs/",
+     "year": 2027
+    },
+    {
+     "quote": "Acceptance is based on a strict peer review in a double-blind process from June through August of each year.",
+     "url": "https://hicss.hawaii.edu/authors/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/icwsm": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Full papers undergo a comprehensive double-blind peer review process with thorough evaluation by domain experts.",
+     "url": "https://www.icwsm.org/2027/submit/",
+     "year": 2027
+    },
+    {
+     "quote": "Review Process: Double-blind review",
+     "url": "https://www.icwsm.org/2027/submit/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/interact": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "作者承诺在受副主席邀请时提供高质量审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "By submitting to INTERACT, authors commit to contributing to the reviewing process and are required to provide a high-quality peer review when invited by an Associate Chair.",
+     "url": "https://interact2027.org/full-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "Papers which are not anonymized may not be accepted.",
+     "url": "https://interact2027.org/anonymity-policy/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/iss": {
+   "mode": "invited",
+   "blind": "single",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Full papers are selected using a refereed process , meeting the ACM's highest requirements for rigorous review by the ISS Editorial Board, its associate editors, and peer experts.",
+     "url": "https://iss.acm.org/2026/authors/papers",
+     "year": 2026
+    },
+    {
+     "quote": "Submissions are not anonymous.",
+     "url": "https://iss.acm.org/2026/authors/case_studies/",
+     "year": 2026
+    }
+   ]
+  },
+  "HI/iui": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "ACM IUI uses a double-blind review process.",
+     "url": "https://iui.acm.org/2027/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/mobilehci": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "We use a refereed process, i.e., an editorial board and a set of external reviewers will review the submitted papers.",
+     "url": "https://mobilehci.acm.org/2027/submission/",
+     "year": 2027
+    },
+    {
+     "quote": "Reviewing will be conducted in a double-anonymous fashion, i.e., reviewers and authors are anonymous to each other.",
+     "url": "https://mobilehci.acm.org/2027/submission/",
+     "year": 2027
+    }
+   ]
+  },
+  "HI/percom": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "PerCom 2027 will use a double-blind review process.",
+     "url": "https://percom.org/call-for-papers/",
+     "year": 2027,
+     "via": "search"
+    }
+   ]
+  },
+  "HI/uist": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Refereed, i.e. the program committee and two external reviewers will review submitted papers",
+     "url": "https://uist.acm.org/2026/cfp",
+     "year": 2026
+    }
+   ]
+  },
+  "HI/whc": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "每篇投稿的作者合计至少审 3 篇。",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "To expand our reviewing pool and uphold high-quality reviews, we require one or more authors of each submission to register as a reviewer in PCS during submission and agree to review at least three papers combined.",
+     "url": "https://2025.worldhaptics.org/papers-a/",
+     "year": 2025
+    },
+    {
+     "quote": "The CEB decided to continue using double-blind review in 2025 based on the strongly positive results of the survey of WHC’23 authors, reviewers, and Associate Editors.",
+     "url": "https://2025.worldhaptics.org/papers-a/",
+     "year": 2025
+    }
+   ]
+  },
+  "MX/bibm": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The paper submission is double blind.",
+     "url": "https://www3.cs.stonybrook.edu/~bibm2026/callforpaper2026.html",
+     "year": 2026
+    }
+   ]
+  },
+  "MX/bigdata": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The conference adopts a single-blind review policy.",
+     "url": "https://bigdataieee.org/BigData2026/calls/papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "MX/chase": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submit a two-column PDF with author and affiliation information removed for double-blind review.",
+     "url": "https://conferences.computer.org/chase2027/call_for_paper.html",
+     "year": 2027
+    }
+   ]
+  },
+  "MX/cloud": {
+   "mode": "invited",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All submitted manuscripts will be peer-reviewed by at least three reviewers.",
+     "url": "https://services.conferences.computer.org/2026/cloud/",
+     "year": 2026
+    }
+   ]
+  },
+  "MX/cogsci": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All paper submissions will be evaluated by peer reviewers who make recommendations to the Program Committee.",
+     "url": "https://cognitivesciencesociety.org/submissions/",
+     "year": 2027
+    },
+    {
+     "quote": "6-page paper submissions follow a strict double-blind submission policy.",
+     "url": "https://cognitivesciencesociety.org/submissions-faq",
+     "year": 2027
+    }
+   ]
+  },
+  "MX/emsoft": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submitted manuscripts must be double blind.",
+     "url": "https://esweek.org/emsoft_cfp/",
+     "year": 2026
+    }
+   ]
+  },
+  "MX/ftc": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be reviewed by a minimum of three regular program committee members or two senior program committee members.",
+     "url": "https://saiconference.com/FTC/CallforPapers",
+     "year": 2027
+    },
+    {
+     "quote": "Submissions will undergo double-blind peer review.",
+     "url": "https://saiconference.com/FTC/CallforPapers",
+     "year": 2027
+    }
+   ]
+  },
+  "MX/icaif": {
+   "mode": "may_ask",
+   "blind": "double",
+   "note": "所有作者同意在被要求时承担少量审稿；合格作者不参与可能被直接拒稿。",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "To ensure papers receive sufficient quantity and quality of reviews, all authors of all submissions agree to undertake a light reviewing load if requested.",
+     "url": "https://icaif25.org/calls-for-papers/",
+     "year": 2025
+    },
+    {
+     "quote": "ICAIF ’25 will follow a double-blind review process (authors’ identities will not be known to the reviewers, and the reviewers’ identities will not be known to the authors).",
+     "url": "https://icaif25.org/calls-for-papers/",
+     "year": 2025
+    }
+   ]
+  },
+  "MX/icic": {
+   "mode": "invited",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submissions will be peer-reviewed by experts on the basis of",
+     "url": "http://ic-icc.cn/2027/index.php",
+     "year": 2027
+    }
+   ]
+  },
+  "MX/miccai": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿至少一位合作者必须审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At least one co-author of the paper must review for MICCAI 2026.",
+     "url": "https://conferences.miccai.org/2026/en/PAPER-SUBMISSION-GUIDELINES.html",
+     "year": 2026
+    },
+    {
+     "quote": "double-blind review process.",
+     "url": "https://conferences.miccai.org/2027/en/PAPER-SUBMISSION-FAQ.html",
+     "year": 2027
+    }
+   ]
+  },
+  "MX/recomb": {
+   "mode": "invited",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The Program Committee will rigorously review submitted papers.",
+     "url": "https://recomb.org/recomb2027/call_for_papers",
+     "year": 2027
+    },
+    {
+     "quote": "Reviewing is single-blind; authors are not required to anonymize their submissions.",
+     "url": "https://recomb.org/recomb2027/call_for_papers",
+     "year": 2027
+    }
+   ]
+  },
+  "MX/rtss": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The program committee has done a very thorough work and carefully reviewed the 350 received submissions.",
+     "url": "http://2026.rtss.org/",
+     "year": 2026
+    },
+    {
+     "quote": "Double Blind Submission Requirements",
+     "url": "http://2026.rtss.org/submissions/cfp/",
+     "year": 2026
+    }
+   ]
+  },
+  "MX/sai-computing": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each paper will be reviewed by at least three regular program committee members or two senior program committee members.",
+     "url": "https://saiconference.com/Computing/CallforPapers",
+     "year": 2027
+    },
+    {
+     "quote": "Double-blind review - your PDF must be fully anonymised.",
+     "url": "https://saiconference.com/Computing/Submit",
+     "year": 2027
+    }
+   ]
+  },
+  "MX/sigcse": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The goals for each paper submission to receive at least three reviews and a meta-review.",
+     "url": "https://2027.sigcse-ts.acm.org/info/reviewer-information-and-guidelines",
+     "year": 2027
+    },
+    {
+     "quote": "Dual-Anonymous Review Process",
+     "url": "https://2027.sigcse-ts.acm.org/info/reviewer-information-and-guidelines",
+     "year": 2027
+    }
+   ]
+  },
+  "MX/sigspatial": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "ACM SIGSPATIAL is a single-blind conference; therefore, the names and affiliations of the authors should be listed in the submitted version.",
+     "url": "https://sigspatial2026.sigspatial.org/research-submission.html",
+     "year": 2026
+    }
+   ]
+  },
+  "MX/smc": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 2 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Papers will be reviewed (single-blinded) by at least two referees for technical merit and content.",
+     "url": "https://www.ieeesmc2026.org/call-for-papers",
+     "year": 2026
+    },
+    {
+     "quote": "The IEEE SMC 2026 conference utilizes a single-blind review process.",
+     "url": "https://www.ieeesmc2026.org/call-for-papers",
+     "year": 2026
+    }
+   ]
+  },
+  "MX/wine": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "WINE 2026 will use double-blind reviewing like all other major conferences.",
+     "url": "https://wine2026conf.github.io/",
+     "year": 2026
+    }
+   ]
+  },
+  "MX/www": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Every paper receives at least three reviews.",
+     "url": "https://www2027.thewebconf.org/reviewer-guidelines/",
+     "year": 2027
+    },
+    {
+     "quote": "The review process will be double-blind.",
+     "url": "https://www2027.thewebconf.org/research-track-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/apnet": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be judged based on their quality and relevance through double-blind reviewing, where the identities of the authors are withheld from the reviewers.",
+     "url": "https://conferences.sigcomm.org/events/apnet2025/submission.php",
+     "year": 2025
+    },
+    {
+     "quote": "Reviewing will be double-blind: no author or affiliation information should appear in the submission.",
+     "url": "https://conferences.sigcomm.org/events/apnet2025/cfp.php",
+     "year": 2025
+    }
+   ]
+  },
+  "NW/conext": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "These instructions will include the list of minimum necessary changes required by the PC for the paper to be accepted.",
+     "url": "https://conferences2.sigcomm.org/co-next/2026/partials/cfp.html",
+     "year": 2026
+    },
+    {
+     "quote": "All the submissions should be double-anonymous (more instructions below) and will be peer-reviewed.",
+     "url": "https://conferences2.sigcomm.org/co-next/2026/partials/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "NW/hotnets": {
+   "mode": "invited",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The program committee will conduct a first review round focused on assessing the paper’s central contribution, intellectual ambition, and potential to influence future research directions or stimulate meaningful discussion within the HotNets community.",
+     "url": "https://conferences.sigcomm.org/hotnets/2026/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "NW/icc": {
+   "mode": "invited",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "The ICC 2025 Technical Program Committee went through a rigorous process to review all the papers submitted and select the best ones among them.",
+     "url": "https://icc2025.ieee-icc.org/authors/instructions-presenters.html",
+     "year": 2025
+    }
+   ]
+  },
+  "NW/icnp": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "with authors’ names and affiliations removed for double-blind review",
+     "url": "https://icnp26.cs.ucr.edu/submission.html",
+     "year": 2026
+    }
+   ]
+  },
+  "NW/imc": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "PC members and other reviewers are expected to not actively attempt to deanonymize papers.",
+     "url": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
+     "year": 2027
+    },
+    {
+     "quote": "IMC follows a double-blind review process.",
+     "url": "https://conferences.sigcomm.org/imc/2027/submission-instructions/",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/infocom": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be judged based on their quality and relevance through double-blind reviewing, where the identities of the authors are withheld from the reviewers.",
+     "url": "https://infocom2027.ieee-infocom.org/submission-guidelines",
+     "year": 2027
+    },
+    {
+     "quote": "IEEE INFOCOM incorporates a rigorous double-blind review process.",
+     "url": "https://infocom2027.ieee-infocom.org/submission-guidelines",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/ipsn": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2024,
+   "evidence": [
+    {
+     "quote": "IPSN 2024 accepts double-blind paper submissions which have not been previously published.",
+     "url": "https://ipsn.acm.org/2024/cfp.html",
+     "year": 2024
+    }
+   ]
+  },
+  "NW/iscc": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All submissions will undergo a single blind peer review by three independent reviewers",
+     "url": "https://ieee-iscc.computer.org/2026/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "NW/iwqos": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The review process will be double-blind, requiring submissions to avoid revealing the authors' names and affiliations, as well as to refrain from obvious self-references.",
+     "url": "https://iwqos2027.ieee-iwqos.org/call-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/lcn": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The LCN Conference implements a double-blind review process.",
+     "url": "https://www.ieeelcn.org/Author_Information.html",
+     "year": 2026
+    }
+   ]
+  },
+  "NW/mmsys": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "All submissions will be peer-reviewed by at least three TPC members.",
+     "url": "https://2025.acmmmsys.org/research-track.html",
+     "year": 2025
+    },
+    {
+     "quote": "Submission format: Double blind using ACM proceedings style format (two-column LaTeX template with document class \\documentclass[sigconf,review,anonymous]{acmart})",
+     "url": "https://2025.acmmmsys.org/research-track.html",
+     "year": 2025
+    }
+   ]
+  },
+  "NW/mobicom": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须指定一位资深作者审稿，最多 3 篇。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At the time of submission, the authors must designate one senior author as the reviewing author and provide the corresponding contact details, affiliation, and areas of expertise.",
+     "url": "https://www.sigmobile.org/mobicom/2027/cfp.html",
+     "year": 2027
+    },
+    {
+     "quote": "[3] Reference deleted for double-blind review.",
+     "url": "https://www.sigmobile.org/mobicom/2027/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/mobihoc": {
+   "mode": "invited",
+   "blind": "mixed",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The goal of this rebuttal stage is to give the PC members an opportunity to get answers to specific questions and to give authors the opportunity to correct substantial factual mistakes in the reviews.",
+     "url": "https://www.sigmobile.org/mobihoc/2026/submission.html",
+     "year": 2026
+    },
+    {
+     "quote": "All submissions will be reviewed using an optional-blind policy.",
+     "url": "https://www.sigmobile.org/mobihoc/2026/submission.html",
+     "year": 2026
+    }
+   ]
+  },
+  "NW/mobisys": {
+   "mode": "invited",
+   "blind": "single",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The review will be compiled by a TPC member and will summarize the strengths and weaknesses of the paper as evaluated by the TPC.",
+     "url": "https://www.sigmobile.org/mobisys/2027/call_for_papers/",
+     "year": 2027
+    },
+    {
+     "quote": "Starting in 2026, MobiSys reverted to a single-blind review process.",
+     "url": "https://www.sigmobile.org/mobisys/2027/call_for_papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/msn": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2024,
+   "evidence": [
+    {
+     "quote": "The full paper review process is single-blind, i.e., no need to hide the authors' information.",
+     "url": "https://ieee-msn.org/2024/cf-papers.php",
+     "year": 2024
+    }
+   ]
+  },
+  "NW/networking": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be judged based on their quality and relevance through double-blind peer review, where the identities of authors are withheld from reviewers and the identities of reviewers are withheld from authors.",
+     "url": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+     "year": 2027
+    },
+    {
+     "quote": "Instructions for Preparing a Paper for Double-Blind Review",
+     "url": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/nsdi": {
+   "mode": "invited",
+   "blind": "double",
+   "evidence": [
+    {
+     "quote": "To review one-shot revisions, PC members who give one-shot-revision decisions for the fall deadline are required to participate as external reviewers in the following year.",
+     "url": "https://www.usenix.org/conference/nsdi27/call-for-papers"
+    },
+    {
+     "quote": "NSDI is double-blind: authors should make a good faith effort to anonymize papers, with some exceptions for the operational track papers as noted above.",
+     "url": "https://www.usenix.org/conference/nsdi27/call-for-papers"
+    }
+   ]
+  },
+  "NW/secon": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be judged based on their quality and relevance through double-blind reviewing, where the identities of the authors are withheld from the reviewers.",
+     "url": "https://secon2026.ieee-secon.org/call-papers",
+     "year": 2026
+    },
+    {
+     "quote": "Double-blind submission policy",
+     "url": "https://secon2027.ieee-secon.org/call-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/sensys": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Double-blind review: follow the Anonymity Policy (see below).",
+     "url": "https://sensys.acm.org/2027/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/sigcomm": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "note": "每篇投稿须指定一位愿意提供外部评审的作者，但其不属于正式程序委员会。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submitted papers must name an author who is willing to provide external reviews.",
+     "url": "https://conferences.sigcomm.org/sigcomm/2027/cfp/",
+     "year": 2027
+    },
+    {
+     "quote": "However, if there is a breach of double-blind reviewing, the author and/or reviewer should report it to the PC Chairs.",
+     "url": "https://conferences.sigcomm.org/sigcomm/2027/submission/",
+     "year": 2027
+    }
+   ]
+  },
+  "NW/wcnc": {
+   "mode": "invited",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "The WCNC 2026 Technical Program Committee went through a rigorous process to review all the papers submitted and select the best ones.",
+     "url": "https://wcnc2026.ieee-wcnc.org/instructions-paper-presentation",
+     "year": 2026
+    }
+   ]
+  },
+  "NW/wicon": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Single blind review process.",
+     "url": "https://wicon.eai-conferences.org/2026/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "NW/wowmom": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "DOUBLE BLIND REVIEW PROCESS",
+     "url": "https://www.cs.unibo.it/wowmom2026/call_for_papers.html",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/acisp": {
+   "mode": "invited",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "and will be reviewed by the full PC.",
+     "url": "https://acisp-conference.github.io/acisp2026/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/acsac": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "After the authors' response period, the papers will be further discussed by the Program Committee (PC) to reach a final decision.",
+     "url": "https://www.acsac.org/2026/submissions/papers/",
+     "year": 2026
+    },
+    {
+     "quote": "Papers will undergo a double-blind review process in two rounds.",
+     "url": "https://www.acsac.org/2026/submissions/papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/asiaccs": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "ASIACCS employs a double-blind reviewing process.",
+     "url": "https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/asiacrypt": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "round, the program committee further reviews the selected submissions by taking into account their",
+     "url": "https://asiacrypt.iacr.org/2026/callforpapers.php",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/ccs": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "In particular, authors should bear in mind that anyone on the program committee may be asked to review any paper.",
+     "url": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+     "year": 2026
+    },
+    {
+     "quote": "To preserve anonymity in the double-blind review process:",
+     "url": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/ches": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Papers proceeding to full review will be double-blind reviewed by at least three members of the TCHES Editorial Board.",
+     "url": "https://ches.iacr.org/2027/papersubmission.php",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/cns": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be judged based on their quality and relevance through double-blind reviewing, where the identities of the authors are withheld from the reviewers.",
+     "url": "https://cns2024.ieee-cns.org/submission-instructions.html",
+     "year": 2024
+    },
+    {
+     "quote": "double-blind policy may be rejected without review.",
+     "url": "https://cns2026.ieee-cns.org/authors/submission-guidelines",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/codaspy": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions are not required to be anonymous but will be reviewed by the PC, holding similar standards as other tracks.",
+     "url": "https://www.codaspy.org/2027/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/crypto": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "1 Reviewers include program committee members for",
+     "url": "https://crypto.iacr.org/2026/papersubmission.php",
+     "year": 2026
+    },
+    {
+     "quote": "The double-blind review process will follow a modified conflict of interest policy; see submission instructions.",
+     "url": "https://crypto.iacr.org/2026/callforpapers.php",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/csfw": {
+   "mode": "may_ask",
+   "blind": "double",
+   "note": "每篇投稿须有一位资深作者作为候补审稿人，可能被要求审最多 3 篇。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At least one senior author of every paper must commit to acting as a “reviewer in reserve”, meaning that they might be called upon by the PC Chairs to review up to 3 papers submitted to the conference in the paper’s cycle or a later cycle.",
+     "url": "https://www.ieee-security.org/TC/CSF2027/cfp.html",
+     "year": 2027
+    },
+    {
+     "quote": "FAQ concerning double-blind reviewing",
+     "url": "https://www.ieee-security.org/TC/CSF2027/faqdoubleblind.html",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/dfrws": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Full research papers 10 pages · double-blind review · proceedings",
+     "url": "https://dfrws.org/conferences/dfceurope2027/",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/dfrws-apac": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "FULL RESEARCH PAPERS that align with the conference topics will undergo a double-blinded peer review process.",
+     "url": "https://dfrws.org/conferences/dfrws-apac-2026/",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/dimva": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "DIMVA 2026 will adopt a double-blind reviewing process.",
+     "url": "https://www.dimva.org/dimva2026/",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/dsn": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The program committee will perform a double-blind review of all submissions, with help from outside referees.",
+     "url": "https://dsn2027-berlin.github.io/call-for-contributions/",
+     "year": 2027
+    },
+    {
+     "quote": "Authors must make a good-faith effort to anonymize their papers for double-blind review.",
+     "url": "https://dsn2027-berlin.github.io/call-for-contributions/",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/esorics": {
+   "mode": "invited",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The program co-chairs require cooperation from both authors and PC members to prevent submissions from being evaluated by reviewers who have a conflict of interest.",
+     "url": "https://www.esorics2027.org/call-for/papers",
+     "year": 2027
+    },
+    {
+     "quote": "Submissions are not anonymous.",
+     "url": "https://www.esorics2027.org/call-for/papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/eurocrypt": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "1 Reviewers include program committee members for",
+     "url": "https://eurocrypt.iacr.org/2027/papersubmission.php",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/eurosp": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "They will be reviewed by the full PC and held to the same standards as traditional research papers, except instead of emphasizing novel research contributions, the emphasis will be on their value to the community.",
+     "url": "https://eurosp2027.ieee-security.org/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/fse": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "1 Reviewers include program committee members for",
+     "url": "https://fse.iacr.org/2027/papersubmission.php",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/icics": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "acknowledgements, or obvious references, for double blind reviews.",
+     "url": "https://sulab-sever.u-aizu.ac.jp/icics2026/submission.html",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/indocrypt": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "It must be anonymous, with no author names, affiliations, acknowledgements, or obvious references; all submissions will go through a double-blind peer-review process.",
+     "url": "https://indocrypt2026.cdacb.in/",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/isc": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "double-blind review process (anonymous submission without obvious references);",
+     "url": "https://isc2026.github.io/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/ndss": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submissions will be reviewed by the Program Committee and accepted submissions will be published by the Internet Society in the Proceedings of NDSS Symposium 2027.",
+     "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "The review process is double-blind.",
+     "url": "https://www.ndss-symposium.org/ndss2027/submissions/cfp-stala/",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/noms": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All papers submitted will undergo single-blind review.",
+     "url": "https://noms2027.ieee-noms.org/authors/submission-guidelines",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/nspw": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submissions will receive desk review by PC chairs and move to double-blind review by at least 3 PC members.",
+     "url": "https://www.nspw.org/2026/cfp",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/pam": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Reviewing will be double-blind:",
+     "url": "https://pam2026.at/cfp/",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/pets": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Full Review: A full review by the editorial board is completed in two rounds.",
+     "url": "https://petsymposium.org/reviews-2027.php",
+     "year": 2027
+    },
+    {
+     "quote": "through double-blind reviewing, where the identities of the authors are withheld",
+     "url": "https://petsymposium.org/authors-2027.php",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/pkc": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "In the second round, the program committee further reviews the",
+     "url": "https://pkc.iacr.org/2027/callforpapers.php",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/raid": {
+   "mode": "invited",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "At least three reviewers per paper",
+     "url": "https://raid2026.org/call.html",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/sacmat": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All papers must be thoroughly anonymized for double-blind review.",
+     "url": "https://www.sacmat.org/2026/call-for-papers.php",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/sais": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Anonymous Submission for Double-Blind Review",
+     "url": "https://www.usenix.org/conference/sais27/call-for-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/satml": {
+   "mode": "reciprocal",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须在摘要登记时提名一位作者代表审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At abstract registration, every paper must nominate one author to review on its behalf, and that author must list their full conflicts in their HotCRP profile (see Conflicts of Interest policy).",
+     "url": "https://satml.org/call-for-papers",
+     "year": 2027
+    },
+    {
+     "quote": "Double-blind review: SaTML follows a double-blind reviewing process.",
+     "url": "https://satml.org/call-for-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/sec": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each paper will receive at least three reviews.",
+     "url": "https://ifipsec.org/guidelines.html",
+     "year": 2027
+    },
+    {
+     "quote": "Submissions should not be anonymised.",
+     "url": "https://ifipsec.org/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/securecomm": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Double-blind review process.",
+     "url": "https://securecomm.eai-conferences.org/2027/call-for-paper/",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/soups": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 2 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Submissions are assigned to at least two reviewers.",
+     "url": "https://www.usenix.org/conference/soups2027/call-for-papers",
+     "year": 2027
+    },
+    {
+     "quote": "All submitted papers will be judged for quality and relevance through double-blind review, in which the authors' identities are withheld from the reviewers.",
+     "url": "https://www.usenix.org/conference/soups2027/call-for-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/sp": {
+   "mode": "invited",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Applying an aggressive desk-reject procedure (for scope as well as quality) to reduce the number of submissions assigned to PC members for full reviewing.",
+     "url": "https://sp2027.ieee-security.org/cfpapers.html",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/srds": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "All submitted papers will be judged based on their quality and relevance through double-blind reviewing, where the identities of the authors are withheld from the reviewers.",
+     "url": "https://srds-conference.org/2025/index.php/call-for-papers/index.htm",
+     "year": 2025
+    }
+   ]
+  },
+  "SC/tcc": {
+   "mode": "invited",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "1 Reviewers include program committee members for",
+     "url": "https://tcc.iacr.org/2026/papersubmission.php",
+     "year": 2026
+    }
+   ]
+  },
+  "SC/uss": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The program committee and external reviewers are required to treat all submissions as confidential.",
+     "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
+     "year": 2027
+    },
+    {
+     "quote": "To preserve double-blind review, artifacts must be shared through anonymous links with no tracking mechanisms.",
+     "url": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SC/wisec": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "They will be reviewed by the program committee and held to the same standards as regular research papers, except instead of emphasizing novel research contributions the emphasis will be on value to the community.",
+     "url": "http://wisec26.events.cispa.de/call-for-papers/",
+     "year": 2026
+    },
+    {
+     "quote": "All papers must be thoroughly anonymized for double-blind review.",
+     "url": "http://wisec26.events.cispa.de/call-for-papers/",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/aplas": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "If such a URL is included in the submission, the contents of the repository should adhere to the guidelines of a double blind review process.",
+     "url": "https://conf.researchr.org/track/aplas-atva-2026/atva-2026",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/apsec": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least three program committee members.",
+     "url": "https://conf.researchr.org/track/apsec-2026/apsec-2026-papers",
+     "year": 2026
+    },
+    {
+     "quote": "Double-Blind Reviewing Policy",
+     "url": "https://conf.researchr.org/track/apsec-2026/apsec-2026-papers",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/ase": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Program chairs will ultimately assign a paper to an area chair (and at least three reviewers), considering the authors’ selection, the paper’s content, and other factors such as (if applicable) possible conflicts of interest.",
+     "url": "https://conf.researchr.org/track/ase-2027/ase-2027-research-track",
+     "year": 2027
+    },
+    {
+     "quote": "In order to ensure the fairness of the reviewing process, the ASE 2027 Research Papers Track will employ a double-anonymous review process, where reviewers do not know the identity of authors, and authors do not know the identity of reviewers.",
+     "url": "https://conf.researchr.org/track/ase-2027/ase-2027-research-track",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/atva": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "If such a URL is included in the submission, the contents of the repository should adhere to the guidelines of a double blind review process.",
+     "url": "https://conf.researchr.org/track/aplas-atva-2026/atva-2026",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/caise": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 2 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least two members of the Program Committee.",
+     "url": "https://caise26.polimi.it/?page_id=390",
+     "year": 2026
+    },
+    {
+     "quote": "As the review process is not blind, please indicate your name and affiliation on your submission.",
+     "url": "https://caise26.polimi.it/?page_id=60",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/cc": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "The purpose of this process is to help the PC and external reviewers reach an initial judgment about the paper without bias, not to make it impossible for them to discover the authors if they were to try.",
+     "url": "https://conf.researchr.org/track/CC-2027/CC-2027-research-papers",
+     "year": 2027
+    },
+    {
+     "quote": "CC uses a double-blind reviewing process.",
+     "url": "https://conf.researchr.org/track/CC-2027/CC-2027-research-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/compsac": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 2 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least two members of the Program Committee.",
+     "url": "https://ieeecompsac.computer.org/2027/research-projects-exhibition-rpe/",
+     "year": 2027
+    },
+    {
+     "quote": "Please note that in order to ensure the fairness of the review process, COMPSAC follows the double-blind review procedure.",
+     "url": "https://ieeecompsac.computer.org/2027/information-for-authors/",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/cp": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "All papers will go through a double-blind reviewing process, meaning that authors and reviewers are mutually anonymous.",
+     "url": "https://cp2026.a4cp.org/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/ease": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "EASE 2027 will employ a double-anonymous review process.",
+     "url": "https://conf.researchr.org/track/ease-2027/ease-2027-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/ecoop": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "投稿量远超预期时，可能请每篇论文的一位作者参与审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "In the event that ECOOP receives many more submissions than anticipated, we reserve the option to ask up to one author of each submitted paper to participate as reviewer.",
+     "url": "https://2027.ecoop.org/track/ecoop-2027-technical-papers",
+     "year": 2027
+    },
+    {
+     "quote": "ECOOP uses double-anonymous reviewing.",
+     "url": "https://2027.ecoop.org/track/ecoop-2027-technical-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/etaps": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "ETAPS conferences will use double-blind reviewing (in the case of TACAS and iFS,",
+     "url": "https://etaps.org/2027/cfp",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/fm": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each paper will be evaluated by at least three members of the Program Committee.",
+     "url": "https://conf.researchr.org/track/fm-2026/fm-2026-research-paper",
+     "year": 2026
+    },
+    {
+     "quote": "Reviewing is single-blind.",
+     "url": "https://conf.researchr.org/track/fm-2026/fm-2026-research-paper",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/fse": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least three members of the program committee.",
+     "url": "https://conf.researchr.org/track/fse-2026/fse-2026-research-papers",
+     "year": 2027
+    },
+    {
+     "quote": "Double-Anonymous Review Process",
+     "url": "https://conf.researchr.org/track/fse-2026/fse-2026-research-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/hotos": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "submissions will be double blind.",
+     "url": "https://sigops.org/s/conferences/hotos/2027/cfp.html",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/iceccs": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each submission will undergo a rigorous single-blind peer-review process by at least three experts.",
+     "url": "https://formal-analysis.com/iceccs/2026/",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/icfem": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each submission will undergo a rigorous single-blind peer-review process by at least three experts.",
+     "url": "https://icfem2026.github.io/",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/icfp": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须有一位作者登记为候补审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "To prepare for the possibility of a higher volume of submissions, we are implementing the “reserve reviewer” policy introduced in OOPSLA’25: for each paper, at least one senior author must—unless exempt under the criteria below—register as a reserve reviewer.",
+     "url": "https://icfp27.sigplan.org/track/icfp-2027-icfp-papers",
+     "year": 2027
+    },
+    {
+     "quote": "ICFP 2027 will use a full double-blind reviewing process.",
+     "url": "https://icfp27.sigplan.org/track/icfp-2027-icfp-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/icpc": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Research papers will be reviewed by at least three members of the Program Committee.",
+     "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-replications-and-negative-results--rene-",
+     "year": 2027
+    },
+    {
+     "quote": "The authors must make every effort to honor the double-anonymous review process.",
+     "url": "https://conf.researchr.org/track/icpc-2027/icpc-2027-early-research-achievements--era-",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/icse": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 2 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submissions are reviewed on the basis of relevance, significance, originality, technical quality, and presentation clarity by at least two members of the program committee, using a single-blind process (i.e., the submission has to include author names and affiliations).",
+     "url": "https://conf.researchr.org/home/icse-2027/sers-2027",
+     "year": 2027
+    },
+    {
+     "quote": "The ICSE 2027 Research Track will employ a double-anonymous review process.",
+     "url": "https://conf.researchr.org/track/icse-2027/icse-2027-research-track",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/icse-chase": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "CHASE will employ a double-anonymous review process.",
+     "url": "https://conf.researchr.org/track/chase-2027/chase-2027-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/icsme": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "All submissions that meet the submission criteria and fit the scope of the conference will be reviewed by at least three members of the program committee.",
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-papers",
+     "year": 2027
+    },
+    {
+     "quote": "ICSME 2027 will use a double-anonymous review process.",
+     "url": "https://conf.researchr.org/track/icsme-2027/icsme-2027-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/icsoc": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 2 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least two members of the Program Committee.",
+     "url": "https://icsoc2026.it.p.lodz.pl/call-for-rpe.html",
+     "year": 2026
+    },
+    {
+     "quote": "the double-blind review process and should avoid",
+     "url": "https://icsoc2026.it.p.lodz.pl/call-research-papers.html",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/icst": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least three members of the ICST 2027 Program Committee.",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-research-papers",
+     "year": 2027
+    },
+    {
+     "quote": "We employ a double-blind reviewing process.",
+     "url": "https://conf.researchr.org/track/icst-2027/icst-2027-research-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/icws": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2025,
+   "evidence": [
+    {
+     "quote": "All submitted manuscripts will be peer-reviewed by at least three members of the program committee.",
+     "url": "https://services.conferences.computer.org/2025/info-for-authors/",
+     "year": 2025
+    },
+    {
+     "quote": "Anonymous manuscripts: All conferences affiliated with IEEE SERVICES implement a double-blind reviewing process.",
+     "url": "https://services.conferences.computer.org/2025/info-for-authors/",
+     "year": 2025
+    }
+   ]
+  },
+  "SE/internetware": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Double-Anonymous Submission Guidelines",
+     "url": "https://conf.researchr.org/track/internetware-2026/internetware-2026-new-idea",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/ispass": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Papers are reviewed double-blind.",
+     "url": "https://ispass.org/2027/submission/",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/issre": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "3 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission will receive three independent reviews and a meta-review authored by a Program Board (PB) member.",
+     "url": "https://conf.researchr.org/track/issre-2027/issre-2027-papers",
+     "year": 2027
+    },
+    {
+     "quote": "Details omitted for double-blind reviewing.”",
+     "url": "https://conf.researchr.org/track/issre-2027/issre-2027-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/issta": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "2 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by two or three members of the program committee.",
+     "url": "https://conf.researchr.org/track/issta-2027/issta-2027-research-papers",
+     "year": 2027
+    },
+    {
+     "quote": "Double-Anonymous Reviewing",
+     "url": "https://conf.researchr.org/track/issta-2027/issta-2027-research-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/lctes": {
+   "mode": "unknown",
+   "blind": "double",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "To enable double-blind reviewing, submissions must adhere to two rules:",
+     "url": "https://pldi26.sigplan.org/home/LCTES-2026",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/middleware": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Every research paper submitted to ACM Middleware 2027 will undergo a “doubly-anonymous” reviewing process: in addition to maintaining the anonymity of the reviewers of the papers, the PC members and reviewers will not know the identity of the authors.",
+     "url": "https://middleware-conf.github.io/2027/call-for-papers/",
+     "year": 2027
+    },
+    {
+     "quote": "Anonymity Requirements for Double-Anonymous Reviewing",
+     "url": "https://middleware-conf.github.io/2027/call-for-papers/",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/models": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "In this period, authors may optionally consult the reviews and answer specific questions from the program committee that will inform the subsequent decision-making process.",
+     "url": "https://conf.researchr.org/track/models-2027/models-2027-research-papers",
+     "year": 2027
+    },
+    {
+     "quote": "A double-anonymous review process will be used for the Foundations Track.",
+     "url": "https://conf.researchr.org/track/models-2027/models-2027-research-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/msr": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "2 位",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each MSR 2027 Research Track paper will be reviewed by two regular PC members and one Junior PC member.",
+     "url": "https://2027.msrconf.org/track/msr-2027-junior-pc",
+     "year": 2027
+    },
+    {
+     "quote": "The authors must make every effort to honor the double-anonymous review process.",
+     "url": "https://2027.msrconf.org/track/msr-2027-mining-challenge",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/oopsla": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须有一位作者登记为候补审稿人，可能被要求审稿。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At least one author of a paper submission must be registered as a Reserve Reviewer as per the Reserve Reviewer Policy.",
+     "url": "https://2027.splashcon.org/track/splashoopsla2027",
+     "year": 2027
+    },
+    {
+     "quote": "PACMPL uses double-blind reviewing.",
+     "url": "https://2027.splashcon.org/track/splashoopsla2027",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/osdi": {
+   "mode": "may_ask",
+   "blind": "double",
+   "note": "每篇投稿须指定一位作者作为候选资深审稿人，需要时可能被邀请。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission must also name one of its authors as a Volunteer Candidate Senior Reviewer who is not already on the OSDI '27 Program Committee.",
+     "url": "https://www.usenix.org/conference/osdi27/call-for-papers",
+     "year": 2027
+    },
+    {
+     "quote": "The paper review process is double-blind.",
+     "url": "https://www.usenix.org/conference/osdi27/call-for-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/pepm": {
+   "mode": "unknown",
+   "blind": "single",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Reviewing will be single-blind.",
+     "url": "https://popl27.sigplan.org/home/pepm-2027",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/pldi": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须有一位资深作者登记为候补审稿人。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "To prepare for the possibility of a higher volume of submissions, we are implementing the same “reserve reviewer” policy introduced in OOPSLA’25: for each paper, at least one senior author must — unless exempt under the criteria below — register as a reserve reviewer.",
+     "url": "https://pldi27.sigplan.org/track/pldi-2027-papers",
+     "year": 2027
+    },
+    {
+     "quote": "FAQ on Double-Blind Reviewing",
+     "url": "https://pldi27.sigplan.org/track/pldi-2027-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/popl": {
+   "mode": "may_ask",
+   "blind": "double",
+   "rebuttal": true,
+   "note": "每篇投稿须有一位作者登记为候补审稿人，投稿量超预期时启用。",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "At least one author of each paper submission must be registered as a Reserve Reviewer as per the Reserve Reviewer Policy below.",
+     "url": "https://popl27.sigplan.org/track/POPL-2027-popl-research-papers",
+     "year": 2027
+    },
+    {
+     "quote": "FAQ on Double-Blind Reviewing",
+     "url": "https://popl27.sigplan.org/track/POPL-2027-popl-research-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/qrs": {
+   "mode": "invited",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Each submission will be reviewed by at least three members of the Program Committee and evaluated on originality, contribution, soundness, presentation, and relatedness.",
+     "url": "https://qrs26.techconf.org/submission",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/re": {
+   "mode": "invited",
+   "blind": "double",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Our Program Committee includes prominent researchers in requirements engineering and beyond and will ensure fair treatment of your submissions using high review standards and well-defined criteria.",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-papers",
+     "year": 2027
+    },
+    {
+     "quote": "Instructions for the Double-Blind Review Process",
+     "url": "https://conf.researchr.org/track/RE-2027/RE-2027-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/refsq": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Each submission in the scope of REFSQ will undergo a double-blind review process that will involve at least three members of the program committee.",
+     "url": "https://2027.refsq.org/track/refsq-2027-research-papers",
+     "year": 2027
+    },
+    {
+     "quote": "REFSQ 2027 follows a double-blind review process.",
+     "url": "https://2027.refsq.org/track/refsq-2027-open-science",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/rv": {
+   "mode": "invited",
+   "blind": "single",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Papers in each category will be reviewed by at least three members of the Program Committee in a single-blind review process.",
+     "url": "https://rv2026.smithengineering.queensu.ca/cfp/",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/saner": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Research papers will be reviewed by at least three members of the Program Committee.",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-papers",
+     "year": 2027
+    },
+    {
+     "quote": "Omitted per double-blind reviewing.",
+     "url": "https://conf.researchr.org/track/saner-2027/saner-2027-papers",
+     "year": 2027
+    }
+   ]
+  },
+  "SE/sas": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "With the exception of NEAT papers, all papers will follow a double-blind reviewing process.",
+     "url": "https://conf.researchr.org/home/splash-issta-2026/sas-2026",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/scam": {
+   "mode": "invited",
+   "blind": "double",
+   "reviewers": "至少 3 位",
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Submission will be reviewed by at least three members of the program committee, judging the paper on its novelty, quality, importance, evaluation, and scientific rigor.",
+     "url": "https://conf.researchr.org/track/scam-2026/scam-2026-research-track",
+     "year": 2026
+    },
+    {
+     "quote": "We follow a double-blind reviewing process.",
+     "url": "https://conf.researchr.org/track/scam-2026/scam-2026-research-track",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/sosp": {
+   "mode": "invited",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2026,
+   "evidence": [
+    {
+     "quote": "Reviewing will be done mostly by members of the program committee, with limited use of outside reviewers.",
+     "url": "https://sigops.org/s/conferences/sosp/2026/cfp.html",
+     "year": 2026
+    },
+    {
+     "quote": "SOSP will use double-blind reviewing.",
+     "url": "https://sigops.org/s/conferences/sosp/2026/cfp.html",
+     "year": 2026
+    }
+   ]
+  },
+  "SE/vmcai": {
+   "mode": "unknown",
+   "blind": "double",
+   "rebuttal": true,
+   "year": 2027,
+   "evidence": [
+    {
+     "quote": "Regular paper submissions will undergo a double-blind review process.",
+     "url": "https://conf.researchr.org/track/vmcai-2027/vmcai-2027-papers",
+     "year": 2027
+    }
+   ]
+  }
+ }
+}
