@@ -25,11 +25,14 @@ from collector.store import DEFAULT_DATA_DIR  # noqa: E402
 def main() -> int:
     p = argparse.ArgumentParser(description="Conference submission planner (local).")
     p.add_argument("--host", default="127.0.0.1")
+    p.add_argument("--lan", action="store_true", help="accept other devices on the local network (no login!)")
     p.add_argument("--port", type=int, default=8765)
     p.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
     p.add_argument("--no-browser", action="store_true", help="do not open a browser window")
     p.add_argument("--no-update", action="store_true", help="skip the update check on startup")
     args = p.parse_args()
+    if args.lan:
+        args.host = "0.0.0.0"
 
     app = App(args.data_dir)
     server = None
@@ -46,6 +49,9 @@ def main() -> int:
     url = "http://{}:{}/".format("127.0.0.1" if args.host in ("0.0.0.0", "") else args.host,
                                  server.server_address[1])
     print("Submission planner running at {}  (Ctrl+C to stop)".format(url), flush=True)
+    if args.host == "0.0.0.0":
+        print("Local network: http://<IP of this computer>:{}/  (no login: anyone on the network can edit)".format(
+            server.server_address[1]), flush=True)
     app.scheduler.start(check_on_start=not args.no_update)
     if not args.no_browser:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()

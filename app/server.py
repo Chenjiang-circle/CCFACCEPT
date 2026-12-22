@@ -2,12 +2,14 @@
 
 Security for a localhost app:
 - binds to 127.0.0.1 by default;
-- rejects requests whose Host header is not localhost (DNS-rebinding guard);
+- rejects requests whose Host header is not localhost (DNS-rebinding guard); when bound
+  to the LAN, bare IP addresses are accepted too, since rebinding needs a domain name;
 - write endpoints require Content-Type: application/json, which a foreign web page
   cannot send cross-origin without a CORS preflight (never answered here).
 """
 from __future__ import annotations
 
+import ipaddress
 import json
 import mimetypes
 import threading
@@ -66,6 +68,7 @@ class App:
 class Handler(BaseHTTPRequestHandler):
     server_version = "SubmissionPlanner/0.1"
     app: App = None  # set by make_server
+    lan = False
 
     # ------------------------------------------------------------ plumbing
     def log_message(self, fmt, *args):  # keep the console quiet
@@ -73,7 +76,15 @@ class Handler(BaseHTTPRequestHandler):
 
     def _host_ok(self) -> bool:
         host = (self.headers.get("Host") or "").rsplit(":", 1)[0]
-        return host in ALLOWED_HOSTS
+        if host in ALLOWED_HOSTS:
+            return True
+        if not self.lan:
+            return False
+        try:
+            ipaddress.ip_address(host.strip("[]"))
+            return True
+        except ValueError:
+            return False
 
     def _send(self, status: int, body: bytes, ctype: str, extra=None) -> None:
         self.send_response(status)
@@ -350,7 +361,7 @@ PLANNING_ACTIONS = {
 
 
 def make_server(app: App, host: str, port: int) -> ThreadingHTTPServer:
-    handler = type("BoundHandler", (Handler,), {"app": app})
+    handler = type("BoundHandler", (Handler,), {"app": app, "lan": host not in ("127.0.0.1", "localhost", "::1")})
     server = ThreadingHTTPServer((host, port), handler)
     server.daemon_threads = True
     return server
